@@ -278,3 +278,5 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 /* Keep the same compact, touch-friendly controls for rotation and zoom. */
 #camera-nav button:not([data-dir]){display:grid;place-items:center;min-width:44px;width:44px;height:44px;min-height:44px;padding:0;font-size:26px;line-height:1;border-radius:8px;background:#26343df0;color:#f4e4bd;border:1px solid #a58e61;touch-action:manipulation}
 #camera-nav #zoom-out{margin-left:4px}
+
+.initiative-card.resting{opacity:.85;border-color:#518e73}.initiative-card.resting small{color:#9ae3bd}
