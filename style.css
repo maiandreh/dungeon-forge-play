@@ -266,3 +266,11 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 }
 
 @media(max-width:700px),(max-width:1024px) and (pointer:coarse){#target-menu:has(.target-disclosure[open]) .target-primary{display:none}}
+
+/* Restricted 2.5D camera: two rotation controls, no pan/zoom toolbar. */
+#camera-nav{position:absolute;top:10px;right:10px;bottom:auto;left:auto;display:flex;gap:5px;grid-template-columns:none;z-index:6}
+#camera-nav[hidden]{display:none!important}
+#camera-nav button[data-dir]{display:grid;place-items:center;min-width:44px;width:44px;height:44px;min-height:44px;padding:0;font-size:26px;line-height:1;grid-column:auto;grid-row:auto;border-radius:8px;background:#26343df0;color:#f4e4bd;border:1px solid #a58e61;touch-action:manipulation}
+#camera-nav button:active{background:#a58e61;color:#17212a}
+#view3d canvas{touch-action:none}
+@media(max-height:490px) and (pointer:coarse){#camera-nav{top:6px;right:6px}}
