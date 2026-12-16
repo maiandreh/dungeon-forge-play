@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "quaternius-rpg",
+  "author": "Quaternius",
+  "license": "CC0-1.0",
+  "source": "https://quaternius.com/packs/rpgcharacters.html",
+  "models": [
+    {
+      "id": "quaternius:warrior",
+      "selector": {
+        "classId": "fighter"
+      },
+      "url": "./default/Warrior.gltf",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Sword_Attack",
+          "Punch"
+        ],
+        "cast": [
+          "Punch"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "dodge": [
+          "Roll"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Warrior.gltf"
+    },
+    {
+      "id": "quaternius:rogue",
+      "selector": {
+        "classId": "rogue"
+      },
+      "url": "./default/Rogue.gltf",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Dagger_Attack",
+          "Punch"
+        ],
+        "cast": [
+          "Punch"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "dodge": [
+          "Roll"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Rogue.gltf"
+    },
+    {
+      "id": "quaternius:cleric",
+      "selector": {
+        "classId": "cleric"
+      },
+      "url": "./default/Cleric.gltf",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Staff_Attack",
+          "Punch"
+        ],
+        "cast": [
+          "Spell1"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Cleric.gltf"
+    },
+    {
+      "id": "quaternius:wizard",
+      "selector": {
+        "classId": "wizard"
+      },
+      "url": "./default/Wizard.gltf",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Staff_Attack",
+          "Punch"
+        ],
+        "cast": [
+          "Spell1"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "dodge": [
+          "Roll"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Wizard.gltf"
+    }
+  ]
+}

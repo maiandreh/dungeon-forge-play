@@ -1,0 +1,22 @@
+{
+  "id": "community:blade",
+  "name": "Lâmina da cripta",
+  "slot": "melee",
+  "die": 8,
+  "attribute": "str",
+  "reach": 1,
+  "modifiers": [
+    {
+      "scope": "attack",
+      "mode": "melee",
+      "type": "flat",
+      "value": 1
+    },
+    {
+      "scope": "damage",
+      "mode": "melee",
+      "type": "die",
+      "value": 4
+    }
+  ]
+}
