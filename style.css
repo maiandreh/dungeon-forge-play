@@ -274,3 +274,7 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 #camera-nav button:active{background:#a58e61;color:#17212a}
 #view3d canvas{touch-action:none}
 @media(max-height:490px) and (pointer:coarse){#camera-nav{top:6px;right:6px}}
+
+/* Keep the same compact, touch-friendly controls for rotation and zoom. */
+#camera-nav button:not([data-dir]){display:grid;place-items:center;min-width:44px;width:44px;height:44px;min-height:44px;padding:0;font-size:26px;line-height:1;border-radius:8px;background:#26343df0;color:#f4e4bd;border:1px solid #a58e61;touch-action:manipulation}
+#camera-nav #zoom-out{margin-left:4px}
