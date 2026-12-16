@@ -121,3 +121,35 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 #target-menu .target-disclosure summary::after{content:'+';color:#d0b77d}#target-menu .target-disclosure[open] summary::after{content:'−'}
 @media(max-width:800px){main{grid-template-columns:minmax(0,1fr) 190px}.game-header h1{font-size:17px}.game-header .game-brand{gap:7px}.game-header #expedition-info{font-size:10px}.game-header .settings-panel small{display:block}}
 @media(max-width:560px){main{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(95px,30%)}.game-header{padding:5px 6px}.game-header .game-brand{flex-direction:column;align-items:flex-start;gap:1px}.game-header .game-top-actions{gap:4px}#camera-extra{bottom:8px}#camera-nav{bottom:8px}}
+
+/* Turn action belongs to the battlefield, not the character inspection panel. */
+.map-wrap #end{position:absolute;left:10px;bottom:10px;z-index:8;width:auto;min-height:38px;display:flex;align-items:center;justify-content:center;gap:7px;padding:8px 11px;border:1px solid #e9d09a;border-radius:8px;background:linear-gradient(145deg,#e1c487,#bd9252);color:#1e211e;font-size:12px;box-shadow:0 3px 12px #0007}
+.map-wrap #end .hud-icon{width:19px;height:19px;flex:none}
+.map-wrap #end:disabled{background:#303b42;color:#a2adb4;border-color:#64717b;opacity:.7;box-shadow:none;cursor:not-allowed}
+.map-wrap #end:focus-visible{outline:2px solid #fff1c0;outline-offset:3px}
+#target-menu{max-height:calc(100% - 64px)}
+/* Mobile: map and HUD are separate stacked regions in normal document flow. */
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ html{height:auto;min-height:100%;overflow-y:scroll;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#9b8b6d #192129}
+ body{display:block;height:auto;min-height:100svh;overflow:visible}
+ main{display:flex;flex-direction:column;gap:8px;min-height:0;height:auto;overflow:visible;padding:6px 8px max(8px,env(safe-area-inset-bottom))}
+ .stage{height:auto;flex:none;min-width:0}
+ .map-wrap{height:clamp(320px,64svh,580px);min-height:320px;flex:none}
+ .combat-hud{display:flex;flex-direction:column;align-self:stretch;min-height:0;max-height:none;height:auto;overflow:visible;padding:8px;gap:7px}
+ #initiative{overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:thin}
+ #view3d:not(.menu-panorama) canvas{touch-action:pan-y!important}
+ #camera-nav{top:9px;bottom:auto;right:9px}
+ #camera-nav button{width:37px;height:37px;font-size:17px}
+ #camera-extra{right:8px;bottom:8px}
+ #camera-extra button{min-width:37px;min-height:40px;font-size:16px}
+ .map-wrap #end{left:8px;bottom:8px;min-height:44px;padding:8px 10px;font-size:12px}
+ #target-menu .target-actions .target-action{min-height:36px}
+ #target-menu .target-disclosure summary{padding:8px 2px}
+ #party-dialog,#sheet-dialog{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+ html:has(body.menu-mode){height:100%;overflow:hidden}
+ body.menu-mode{height:100dvh;overflow:hidden}
+ ::-webkit-scrollbar{width:7px;height:6px}
+ ::-webkit-scrollbar-track{background:#192129}
+ ::-webkit-scrollbar-thumb{background:#9b8b6d;border-radius:6px}
+}
+@media(max-width:355px){.map-wrap #end{padding:8px;font-size:11px;gap:4px}#camera-extra button{min-width:33px}}
