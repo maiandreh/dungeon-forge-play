@@ -82,3 +82,5 @@ body.menu-mode>header,body.menu-mode>main{visibility:hidden}
 
 /* Automatic initiative: keep the actual d20 and modifier beside the total. */
 .initiative-score{display:flex;align-items:center;gap:7px;white-space:nowrap}.initiative-score small{font-size:10px;color:#b5bec4;font-variant-numeric:tabular-nums}.initiative-card .initiative-score .hud-chip{font-weight:700;color:#f0dbad}.initiative-card.active .initiative-score .hud-chip{color:#c6ffe9}
+
+.floor-progress{display:grid;gap:5px;padding:8px 10px;background:#222d2b;border:1px solid #677c65;border-radius:8px;flex:0 0 auto}.floor-progress strong{font:700 14px Georgia,serif;color:#dcd2ae}.floor-progress span{font-size:11px;line-height:1.35;color:#c0cdc5}.floor-progress button{padding:7px;font-size:12px}.floor-progress button:disabled{opacity:.45;cursor:default}@media(max-width:560px){.floor-progress{grid-column:1/-1}}
