@@ -10,7 +10,7 @@
       "selector": {
         "classId": "fighter"
       },
-      "url": "./default/Warrior.gltf",
+      "url": "./default/Warrior.glb",
       "height": 1.25,
       "animations": {
         "idle": [
@@ -49,7 +49,7 @@
       "selector": {
         "classId": "rogue"
       },
-      "url": "./default/Rogue.gltf",
+      "url": "./default/Rogue.glb",
       "height": 1.25,
       "animations": {
         "idle": [
@@ -88,7 +88,7 @@
       "selector": {
         "classId": "cleric"
       },
-      "url": "./default/Cleric.gltf",
+      "url": "./default/Cleric.glb",
       "height": 1.25,
       "animations": {
         "idle": [
@@ -124,7 +124,7 @@
       "selector": {
         "classId": "wizard"
       },
-      "url": "./default/Wizard.gltf",
+      "url": "./default/Wizard.glb",
       "height": 1.25,
       "animations": {
         "idle": [

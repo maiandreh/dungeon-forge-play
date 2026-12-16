@@ -280,3 +280,47 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 #camera-nav #zoom-out{margin-left:4px}
 
 .initiative-card.resting{opacity:.85;border-color:#518e73}.initiative-card.resting small{color:#9ae3bd}
+
+/* Progressive rendering: the interactive canvas covers the loading 3D host only until it is ready. */
+#map{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:none;background:#141a20}
+#render-status,.asset-status{position:absolute;top:8px;left:8px;right:auto;z-index:5;max-width:calc(100% - 210px);padding:4px 7px;border-radius:7px;background:#182229e8;border:1px solid #52606b;color:#d5c39e;font:11px/1.2 system-ui;pointer-events:none;white-space:nowrap}
+.asset-status{display:grid;gap:4px;width:max-content}
+.asset-status progress{width:100%;min-width:74px;max-width:120px;height:4px;accent-color:#d7b474}
+#render-status.loading{border-color:#b99960}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ .map-wrap #end{min-height:36px;height:36px;padding:5px 9px;gap:5px;border-radius:7px;font-size:11px;left:7px;bottom:7px}
+ .map-wrap #end .hud-icon{width:16px;height:16px}
+ #camera-nav{top:7px;right:7px;gap:3px}
+ #camera-nav button[data-dir],#camera-nav button:not([data-dir]){width:34px;height:34px;min-height:34px;min-width:34px;font-size:20px;border-radius:6px}
+ #camera-nav #zoom-out{margin-left:2px}
+ #render-status,.asset-status{top:7px;left:7px;max-width:calc(100% - 155px);font-size:10px}
+ .asset-status{max-width:calc(100% - 155px);white-space:normal}
+ .asset-status progress{min-width:40px}
+ .combat-hud{padding:3px;gap:3px;border-radius:7px}
+ .floor-progress{padding:3px 5px;border-radius:5px;min-height:0}
+ .floor-progress span{font-size:10px;line-height:1.2}
+ .hero-panel{padding:4px 5px;gap:3px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .hero-panel .hero-name{font-size:14px;line-height:1.1}
+ .hero-panel .hero-meta{margin:2px 0;line-height:1.1}
+ .hero-panel #stats .hp-track{height:12px}
+ .hero-panel #movement .hud-chip,.hero-panel #resources .resource{padding:2px 3px;font-size:10px;min-height:0}
+ .hero-panel .hud-controls,.hero-panel #search-room{grid-row:3}
+ .hero-panel .hud-controls button,.hero-panel #search-room,.mobile-history-buttons button{height:32px;min-height:32px;max-height:32px;padding:3px 4px!important;font-size:10px;line-height:1.1;border-radius:6px}
+ .hero-panel #search-room{width:auto}
+ .mobile-history-buttons.mobile-only{gap:3px}
+ .mobile-history-buttons button{flex:1}
+}
+
+/* Unified bottom control row, with full labels preserved on larger screens. */
+.search-compact{display:none}
+.hero-panel .hud-controls{flex-wrap:wrap}
+.hero-panel .hud-controls #search-room{flex:1 0 100%;margin:0!important;min-height:32px}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ .hero-panel .hud-controls{grid-column:1/-1;grid-row:3;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin:0}
+ .hero-panel .hud-controls .mobile-history-buttons.mobile-only{display:contents!important}
+ .hero-panel .hud-controls button,.hero-panel .hud-controls #search-room{grid-column:auto;grid-row:auto;min-width:0;width:100%!important;margin:0!important;height:34px;min-height:34px;max-height:34px;padding:3px 2px!important;gap:2px;white-space:nowrap;font-size:10px;overflow:hidden}
+ .hero-panel .hud-controls button .hud-icon{width:11px;height:11px;flex:none}
+ .hero-panel .hud-controls #reaction .hud-icon{display:none}
+ .search-full{display:none}.search-compact{display:inline}
+}
+@media(max-width:350px){.hero-panel .hud-controls button,.hero-panel .hud-controls #search-room{font-size:9px}.hero-panel .hud-controls #open-sheet .hud-icon{display:none}}
