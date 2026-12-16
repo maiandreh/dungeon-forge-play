@@ -79,3 +79,6 @@ body.menu-mode>header,body.menu-mode>main{visibility:hidden}
 @media(max-width:700px){#party-dialog{inset:auto 12px 12px;margin:0 auto;width:min(470px,calc(100vw - 24px));max-height:calc(100dvh - 35px)}#party-dialog::backdrop{background:linear-gradient(0deg,#080b1080,transparent)}}
 
 .party-difficulty{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;color:#d8c7a8;font-size:12px}.party-difficulty select{min-width:0;background:#26313b;color:#eee;padding:6px 10px;border:1px solid #526069;border-radius:6px;font-size:12px}
+
+/* Automatic initiative: keep the actual d20 and modifier beside the total. */
+.initiative-score{display:flex;align-items:center;gap:7px;white-space:nowrap}.initiative-score small{font-size:10px;color:#b5bec4;font-variant-numeric:tabular-nums}.initiative-card .initiative-score .hud-chip{font-weight:700;color:#f0dbad}.initiative-card.active .initiative-score .hud-chip{color:#c6ffe9}
