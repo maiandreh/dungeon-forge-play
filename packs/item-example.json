@@ -1,4 +1,6 @@
 {
+  "schemaVersion": 1,
+  "contentKind": "item",
   "id": "community:blade",
   "name": "Lâmina da cripta",
   "slot": "melee",
