@@ -196,7 +196,6 @@
       "selector": {
         "classId": "ranger"
       },
-      "labOnly": true,
       "url": "./default/Ranger.glb",
       "height": 1.25,
       "animations": {
@@ -243,7 +242,6 @@
       "selector": {
         "classId": "monk"
       },
-      "labOnly": true,
       "url": "./default/Monk.glb",
       "height": 1.25,
       "animations": {

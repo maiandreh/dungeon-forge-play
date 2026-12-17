@@ -18,5 +18,9 @@
       "type": "die",
       "value": 4
     }
-  ]
+  ],
+  "properties": [
+    "versatile"
+  ],
+  "versatileDie": 10
 }
