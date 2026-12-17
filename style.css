@@ -324,3 +324,16 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  .search-full{display:none}.search-compact{display:inline}
 }
 @media(max-width:350px){.hero-panel .hud-controls button,.hero-panel .hud-controls #search-room{font-size:9px}.hero-panel .hud-controls #open-sheet .hud-icon{display:none}}
+
+/* Keep the map viewport independent of short-lived action messages.
+   Suppress the full-surface Android tap highlight; retain focus indicators. */
+.map-wrap #hint{position:absolute;right:10px;bottom:10px;z-index:4;max-width:calc(100% - 165px);padding:6px 8px;border-radius:6px;background:#182229e8;color:#ced6db;font-size:11px;line-height:1.25;text-align:right;pointer-events:none}
+.map-wrap #hint:empty{display:none}
+#view3d canvas,#map,.map-wrap button,.initiative-wrap button,.hud-controls button{-webkit-tap-highlight-color:transparent}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ .initiative-wrap{min-height:58px}
+ .initiative-wrap .initiative-card{height:52px;justify-content:center;overflow:hidden}
+ .initiative-wrap .initiative-card:has(>small){gap:0;padding-block:2px}
+ .initiative-wrap .initiative-card>small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:8px;line-height:1}
+ .map-wrap #hint{right:7px;bottom:7px;max-width:calc(100% - 132px);padding:4px 6px;font-size:10px}
+}

@@ -1,0 +1,1 @@
+function c(){const n=new Map;return(u,i,f)=>{const e=JSON.stringify(i);return n.get(u)===e?!1:(f(),n.set(u,e),!0)}}function o(n,u){let i=0,f=0,e=null;return(r,t,s)=>{if(r<=0||t<=0)return!1;const a=r!==i||t!==f;return a&&(n(r,t),i=r,f=t),a||e!==s?(u(r,t,s),e=s,!0):!1}}export{c as createRenderCache,o as createViewportSizer};
