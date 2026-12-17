@@ -42,7 +42,15 @@
           "Death"
         ]
       },
-      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Warrior.gltf"
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Warrior.gltf",
+      "name": "Guerreiro",
+      "weapon": {
+        "node": "Warrior_Sword",
+        "name": "Espada",
+        "kind": "sword",
+        "url": "./default/weapons/Warrior_Sword.glb",
+        "socket": "Weapon.R"
+      }
     },
     {
       "id": "quaternius:rogue",
@@ -81,7 +89,15 @@
           "Death"
         ]
       },
-      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Rogue.gltf"
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Rogue.gltf",
+      "name": "Ladino",
+      "weapon": {
+        "node": "Rogue_Dagger",
+        "name": "Adaga",
+        "kind": "dagger",
+        "url": "./default/weapons/Rogue_Dagger.glb",
+        "socket": "Weapon.R"
+      }
     },
     {
       "id": "quaternius:cleric",
@@ -117,7 +133,15 @@
           "Death"
         ]
       },
-      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Cleric.gltf"
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Cleric.gltf",
+      "name": "Clérigo",
+      "weapon": {
+        "node": "Cleric_Staff",
+        "name": "Cajado clerical",
+        "kind": "staff",
+        "url": "./default/weapons/Cleric_Staff.glb",
+        "socket": "Weapon.R"
+      }
     },
     {
       "id": "quaternius:wizard",
@@ -156,7 +180,99 @@
           "Death"
         ]
       },
-      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Wizard.gltf"
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Wizard.gltf",
+      "name": "Mago",
+      "weapon": {
+        "node": "Wizard_Staff",
+        "name": "Cajado arcano",
+        "kind": "staff",
+        "url": "./default/weapons/Wizard_Staff.glb",
+        "socket": "Weapon.R"
+      }
+    },
+    {
+      "id": "quaternius:ranger",
+      "name": "Patrulheiro",
+      "selector": {
+        "classId": "ranger"
+      },
+      "labOnly": true,
+      "url": "./default/Ranger.glb",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Punch"
+        ],
+        "ranged": [
+          "Bow_Shoot"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "dodge": [
+          "Roll"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Ranger.gltf",
+      "weapon": {
+        "node": "Ranger_Bow",
+        "name": "Arco",
+        "kind": "bow",
+        "url": "./default/weapons/Ranger_Bow.glb",
+        "socket": "Weapon.R"
+      }
+    },
+    {
+      "id": "quaternius:monk",
+      "name": "Monge",
+      "selector": {
+        "classId": "monk"
+      },
+      "labOnly": true,
+      "url": "./default/Monk.glb",
+      "height": 1.25,
+      "animations": {
+        "idle": [
+          "Idle"
+        ],
+        "walk": [
+          "Walk"
+        ],
+        "run": [
+          "Run"
+        ],
+        "attack": [
+          "Attack"
+        ],
+        "hit": [
+          "RecieveHit"
+        ],
+        "dodge": [
+          "Roll"
+        ],
+        "fall": [
+          "Death"
+        ],
+        "death": [
+          "Death"
+        ]
+      },
+      "upstreamUrl": "https://raw.githubusercontent.com/euuuuuuan/cairnfall-public/8ee4cfd789282c59632a9339e61564b7d6c1acfe/assets/vendor/quaternius_rpg/Monk.gltf"
     }
   ]
 }
