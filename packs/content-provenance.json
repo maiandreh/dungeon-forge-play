@@ -119,7 +119,7 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "reference": "Giant Spider",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; original project-authored DF-004F on-hit save and one-turn condition"
       },
       "core:slime": {
         "source": "srd-5.1",
@@ -131,7 +131,7 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "reference": "Wraith",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; original project-authored DF-004F on-hit save and one-turn condition"
       },
       "core:ghoul": {
         "source": "srd-5.1",
@@ -149,7 +149,7 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "reference": "Giant Scorpion",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; original project-authored DF-004F on-hit save and one-turn condition"
       },
       "core:minotaur": {
         "source": "srd-5.1",

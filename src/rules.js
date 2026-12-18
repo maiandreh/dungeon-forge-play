@@ -1,1 +1,1 @@
-export*from"./domain/character-rules.js?v=0.14.0-80bc0b3bc3d4";
+export*from"./domain/character-rules.js?v=0.14.0-f33940d4ac8c";
