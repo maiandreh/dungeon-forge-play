@@ -566,3 +566,8 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  .hero-panel #stats{grid-column:1/-1;grid-row:1;margin:0}
  .hero-panel .hud-controls{grid-column:1/-1;grid-row:2}
 }
+
+/* Confirm at the selected cell/tap, not across the screen. */
+#tactical-focus[data-anchored=true]{right:auto;bottom:auto}
+#tactical-focus[data-anchored=true][data-side=right]{flex-direction:row-reverse}
+#tactical-focus button[hidden]{display:none!important}
