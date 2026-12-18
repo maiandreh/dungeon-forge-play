@@ -571,3 +571,8 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 #tactical-focus[data-anchored=true]{right:auto;bottom:auto}
 #tactical-focus[data-anchored=true][data-side=right]{flex-direction:row-reverse}
 #tactical-focus button[hidden]{display:none!important}
+
+.world-health[data-projectiles]:not([data-projectiles=""])::before{content:'×' attr(data-projectiles);display:table;margin:0 auto 3px;padding:2px 7px;border:1px solid #c6a6ff;border-radius:12px;background:#29203be8;color:#eee2ff;font-size:14px;font-weight:700;line-height:1.15}
+.world-health[data-health="false"] .hp-track{display:none}
+
+#tactical-focus:has(#focus-undo:not([hidden])) #focus-notice{max-width:min(148px,calc(100vw - 184px))}
