@@ -536,3 +536,19 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 @media(max-height:420px){#tactical-options{max-height: min(53vh,calc(100dvh - 100px))}#tactical-menu{bottom:43px}.tactical-buttons button{min-height:26px}}
 
 .resource.ready.action{color:var(--cmd-action)}.resource.ready.bonus{color:var(--cmd-bonus)}.resource.ready.reaction{color:var(--cmd-reaction)}.resource.class-resource{color:var(--cmd-free)}
+
+/* Selection mode: map and camera remain interactive; only two compact controls overlay it. */
+#tactical-focus{position:absolute;z-index:9;right:10px;bottom:10px;display:flex;gap:6px;align-items:center;pointer-events:auto}
+#tactical-focus[hidden]{display:none!important}
+#tactical-focus button{display:grid;place-items:center;width:42px;height:42px;min-width:42px;min-height:42px;padding:0;border:1px solid #65737c;border-radius:8px;background:#182128ed;color:#d1d9de;box-shadow:0 3px 10px #0005;touch-action:manipulation}
+#tactical-focus button .hud-icon{width:22px;height:22px}
+#tactical-focus #focus-confirm:not(:disabled){background:var(--cmd-color,var(--cmd-move));border-color:var(--cmd-color,var(--cmd-move));color:#132027}
+#tactical-focus #focus-confirm:disabled{color:#7e8a93;background:#202830;border-color:#46515a;opacity:.66}
+#tactical-focus[data-cost=movement]{--cmd-color:var(--cmd-move)}
+.map-wrap.map-selecting #end,.map-wrap.map-selecting #hint,.map-wrap.map-selecting #target-menu{display:none!important}
+.command-card{min-height:36px;position:relative}
+.command-card .command-unavailable{width:13px;height:13px;margin-left:auto;color:#9ba4ab;flex:none}
+.command-card:disabled{background:#252b30;border-color:#4d585f;border-left-color:#687179;color:#9ca5ac;filter:none}
+.command-card:disabled>svg{color:#84919b}
+.parameter-next{justify-self:end;width:auto;min-height:34px;padding:5px 12px;font-size:12px}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){#tactical-focus{right:7px;bottom:7px}#tactical-focus button{width:44px;height:44px;min-width:44px;min-height:44px}.command-card{min-height:36px!important}}
