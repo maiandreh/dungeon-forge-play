@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-17",
+  "scope": "Catálogos atuais e exemplos; não certifica titularidade, proveniência de cada linha nem compatibilidade integral com SRD.",
+  "sources": {
+    "srd-5.1": {
+      "license": "CC-BY-4.0",
+      "url": "https://dnd.wizards.com/resources/systems-reference-document",
+      "scope": "Nomes e regras adaptados; versão de referência principal."
+    },
+    "srd-5.2.1": {
+      "license": "CC-BY-4.0",
+      "url": "https://www.dndbeyond.com/srd",
+      "scope": "Referência complementar explícita; não migra o ruleset."
+    },
+    "project": {
+      "license": "project-authored",
+      "url": "https://github.com/maiandreh/dungeon-forge",
+      "scope": "Design próprio do protótipo; classificação preliminar, não declaração de titularidade absoluta."
+    }
+  },
+  "catalogs": {
+    "spells": {
+      "fire-bolt": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "sacred-flame": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "magic-missile": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "healing-word": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "bless": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "ice-knife": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "reference": "Ice Knife",
+        "adaptation": "localized-and-simplified"
+      },
+      "radiance-burst": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      }
+    },
+    "classes": {
+      "fighter": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "rogue": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "cleric": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "wizard": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "ranger": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "monk": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      }
+    },
+    "creatures": {
+      "core:skeleton": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Skeleton",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:rat": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Giant Rat",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:goblin": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Goblin",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:zombie": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Zombie",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:spider": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Giant Spider",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:slime": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Gray Ooze",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:wraith": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Wraith",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:ghoul": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Ghoul",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:bat": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Giant Bat",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:scorpion": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Giant Scorpion",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:minotaur": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "reference": "Minotaur",
+        "adaptation": "localized-and-simplified"
+      },
+      "core:archer": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "derivedFrom": "srd-5.1",
+        "reference": "Goblin (variante arqueiro)",
+        "adaptation": "project-design"
+      },
+      "core:guardian": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "core:bone-archer": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "derivedFrom": "srd-5.1",
+        "reference": "Skeleton (variante arqueiro)",
+        "adaptation": "project-design"
+      },
+      "core:kobold": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "derivedFrom": "srd-5.1",
+        "reference": "Kobold (variante lanceiro)",
+        "adaptation": "project-design"
+      },
+      "core:orc": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "derivedFrom": "srd-5.1",
+        "reference": "Orc (variante guerreiro)",
+        "adaptation": "project-design"
+      },
+      "core:wolf": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "derivedFrom": "srd-5.1",
+        "reference": "Wolf (variante cavernosa)",
+        "adaptation": "project-design"
+      },
+      "core:mushroom": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "core:fire-imp": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "core:ice-sentinel": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      }
+    },
+    "items": {
+      "staff": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "mace": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "shortbow": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "crossbow": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "scale": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "focus": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "spellbook": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "holy-symbol": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "thieves-tools": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "sword": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "dagger": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "magic-sword": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "bow": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "sling": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "leather": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "chain": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "shield": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "unarmed": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      }
+    },
+    "actions": {
+      "attack": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "ranged": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "martial_strike": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "dash": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "dodge": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "disengage": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "second_wind": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "stabilize": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "hide": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "opportunity": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "switch_weapon": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "weapon_grip": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "equip": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "interact_prop": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "break_prop": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "search_room": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "recognize": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "inspect": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      }
+    },
+    "conditions": {
+      "poisoned": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "blinded": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "unconscious": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "incapacitated": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "restrained": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "prone": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "frightened": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "invisible": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      }
+    },
+    "damageTypes": {
+      "acid": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "bludgeoning": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "cold": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "fire": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "force": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "lightning": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "necrotic": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "piercing": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "poison": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "psychic": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "radiant": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "slashing": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "thunder": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      }
+    },
+    "features": {
+      "second_wind": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "martial_arts": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "unarmored_defense": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      }
+    },
+    "weaponProperties": {
+      "ammunition": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "finesse": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "heavy": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "light": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "loading": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "range": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "reach": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "special": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "thrown": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "two-handed": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      },
+      "versatile": {
+        "source": "srd-5.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified"
+      }
+    },
+    "examples": {
+      "community:slime": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "community:blade": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      }
+    }
+  }
+}
