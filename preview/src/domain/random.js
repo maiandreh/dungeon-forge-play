@@ -1,0 +1,1 @@
+function e(o){let t=2166136261;for(const r of String(o))t=Math.imul(t^r.charCodeAt(0),16777619);return()=>(t=Math.imul(1664525,t)+1013904223|0,(t>>>0)/4294967296)}const n=(o,t)=>1+Math.floor(o()*t);export{n as rollDie,e as seeded};

@@ -1,0 +1,1 @@
+import{stepTacticalTrial as l}from"../generation/headless.js?v=0.15.0-dev.1-7f82c8afdf07";function s(u,o){const r=l(u,o);let n=null,e=!1;return{step(){if(e)return{done:!0,value:n};const t=r.next();return t.done&&(e=!0,n=t.value),t},stop(){e||(r.return(),e=!0)},get closed(){return e}}}export{s as createAutoplay};

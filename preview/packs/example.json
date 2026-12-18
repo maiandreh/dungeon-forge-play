@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "contentKind": "creature",
+  "id": "community:slime",
+  "name": "Gosma da cripta",
+  "hp": 10,
+  "ac": 10,
+  "attack": 2,
+  "damage": 4,
+  "color": "#84c968"
+}

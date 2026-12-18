@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    "quaternius-rpg.json"
+  ]
+}
