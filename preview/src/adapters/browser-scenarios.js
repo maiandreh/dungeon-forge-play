@@ -1,0 +1,1 @@
+import{validateScenarioCatalog as r}from"../generation/prepared.js?v=0.15.1-dev.1-058ae1f8c3b1";async function n(t){const o=new URL("../../packs/scenarios/catalog.json",import.meta.url);o.search=new URL(import.meta.url).search;const a=await fetch(o);if(!a.ok)throw Error("Cat\xE1logo indispon\xEDvel: HTTP "+a.status);return r(await a.json(),t)}export{n as loadScenarioCatalog};

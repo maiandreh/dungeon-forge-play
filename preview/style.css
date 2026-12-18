@@ -592,3 +592,9 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 .autoplay-controls label{display:flex;align-items:center;gap:6px;font-size:.8rem}
 .autoplay-controls button,.autoplay-controls select{min-height:32px}
 .party-difficulty input[type=checkbox]{width:auto;accent-color:#c6a36b}
+
+/* Scenario selection remains scrollable on short/mobile screens. */
+#party-dialog{overflow-y:auto}
+#party-scenario{max-width:68%}
+#party-seed{min-width:0;width:58%}
+#party-scenario-description{font-size:12px;color:#b9c6ce;margin:4px 0 0;line-height:1.35}
