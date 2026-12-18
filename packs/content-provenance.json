@@ -298,11 +298,6 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "adaptation": "localized-and-simplified"
-      },
-      "unarmed": {
-        "source": "project",
-        "status": "reviewed-preliminary",
-        "adaptation": "project-design"
       }
     },
     "actions": {

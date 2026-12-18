@@ -486,3 +486,28 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  .tactical-choices button{min-height:32px;font-size:10px}.tactical-heading strong{font-size:11px}
  .xp-progress{height:12px;line-height:10px;font-size:8px}
 }
+
+/* Local rule references: links open a compact accessible rule dialog. */
+.rule-link{background:transparent!important;border:0!important;border-radius:2px!important;padding:0!important;min-height:0!important;color:#c6d6f2!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left;font:inherit;cursor:pointer}
+.rule-link:hover,.rule-link:focus-visible{color:#ffe1a4!important}
+.sheet-feature{display:flex;flex-direction:column;gap:5px;padding:10px 12px;background:#1a242c;border:1px solid #35444f;border-radius:7px;margin:5px 0}
+.sheet-feature>small{color:#a9b8c3;font-size:12px}
+.sheet-feature>.rule-link,.sheet-feature>strong{font-weight:650}
+.sheet-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.sheet-metric{display:flex;flex-direction:column;gap:5px;background:#1a242c;border:1px solid #35444f;border-radius:7px;padding:9px}
+.sheet-metric>.rule-link{font-size:12px}.sheet-metric>strong{font-size:16px}
+.sheet-rule-list,.rule-related{display:flex;flex-wrap:wrap;gap:8px 16px}
+.sheet-rule-list>.rule-link{font-size:13px}
+.ability-grid .rule-link{font-size:12px}
+.rule-reference-dialog{width:min(480px,calc(100vw - 32px));max-height:85dvh;overflow:auto;background:#1b252e;color:#e5e5da;border:1px solid #aa956a;border-radius:12px;padding:18px;box-shadow:0 12px 50px #0009}
+.rule-reference-dialog::backdrop{background:#0b1219ba}
+.rule-reference-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.rule-reference-heading h2{margin:0;font-size:21px;color:#f3e2bb}
+.rule-reference-heading button{min-width:38px;min-height:38px}
+.rule-reference-dialog p{line-height:1.55;margin:8px 0 12px;font-size:14px}
+.rule-related{border-top:1px solid #47545c;padding-top:12px;gap:8px 14px}.rule-related small{flex-basis:100%;color:#a9b8c3}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ .sheet-feature{padding:7px 9px;margin:3px 0;gap:3px}.sheet-feature>small{font-size:11px}
+ .sheet-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.sheet-metric{padding:6px}.sheet-metric>strong{font-size:13px}
+ .rule-reference-dialog{padding:12px;max-height:90dvh}.rule-reference-dialog p{font-size:13px}
+}
