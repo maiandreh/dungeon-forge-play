@@ -390,6 +390,11 @@
         "source": "project",
         "status": "reviewed-preliminary",
         "adaptation": "project-design"
+      },
+      "action_surge": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "Regra provisória própria: ação adicional com carga por sala de descanso; não reivindica fidelidade integral a uma edição."
       }
     },
     "conditions": {
@@ -516,6 +521,11 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "adaptation": "localized-and-simplified"
+      },
+      "action_surge": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "Regra provisória própria: ação adicional com carga por sala de descanso; não reivindica fidelidade integral a uma edição."
       }
     },
     "weaponProperties": {

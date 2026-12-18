@@ -511,3 +511,28 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  .sheet-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.sheet-metric{padding:6px}.sheet-metric>strong{font-size:13px}
  .rule-reference-dialog{padding:12px;max-height:90dvh}.rule-reference-dialog p{font-size:13px}
 }
+
+/* DF-006C compact turn menu. Color denotes cost; frame denotes nature. */
+:root{--cmd-move:#52b9d6;--cmd-action:#dab36e;--cmd-bonus:#b39ae8;--cmd-free:#e38c79;--cmd-reaction:#64b99c;--cmd-off:#858b92}
+#tactical-menu{width:min(168px,calc(100% - 20px));bottom:58px;gap:0}
+#tactical-menu[data-mode]:not([data-mode=root]){width:min(430px,calc(100% - 20px))}
+#tactical-menu .tactical-buttons[hidden]{display:none}
+.tactical-buttons{display:flex;flex-direction:column;gap:0;padding:3px;}
+.tactical-buttons button{flex-direction:row;justify-content:flex-start;min-height:34px;padding:5px 6px;background:transparent;border:0;border-bottom:1px solid #3b454b;border-radius:0;font-size:12px;color:var(--cmd-color,#e8e0ce);gap:8px}
+.tactical-buttons button:last-child{border-bottom:0}
+.tactical-buttons button svg:last-child{margin-left:auto;width:12px}
+[data-command=movement]{--cmd-color:var(--cmd-move)}[data-command=action],[data-cost=action]{--cmd-color:var(--cmd-action)}[data-command=bonus],[data-cost=bonus]{--cmd-color:var(--cmd-bonus)}[data-command=free],[data-cost=free]{--cmd-color:var(--cmd-free)}
+.tactical-buttons button[data-spent=true]{color:var(--cmd-off)}
+#tactical-options{max-height:min(55vh,calc(100dvh - 235px));overflow:auto;overscroll-behavior:contain;padding:7px;}
+.tactical-heading{position:sticky;top:-7px;background:#172128;z-index:1;padding:2px 0}
+.tactical-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.command-card{display:flex;align-items:center;gap:6px;text-align:left;border:1px solid var(--frame,#6b7b85);border-left:3px solid var(--cmd-color,#aaa);background:var(--card-bg,#263038);color:#eee6d5;min-height:36px;padding:6px!important}
+.command-card>svg{flex:none;color:var(--frame,#a9b4bf);width:19px;height:19px}
+.command-card>span{min-width:0;display:grid;gap:2px}.command-card small{font-size:9px;line-height:1.1;color:#bdc8d0}
+.command-card[data-nature=weapon]{--frame:#9ca9b6;--card-bg:#29323a}.command-card[data-nature=magic]{--frame:#9494e0;--card-bg:#282b43}.command-card[data-nature=class]{--frame:#9ab585;--card-bg:#29392d}.command-card[data-nature=item]{--frame:#b58c59;--card-bg:#392d23}
+.command-card:disabled{opacity:1;filter:saturate(.25);color:#b0b6bb;border-left-color:var(--cmd-off)}
+.command-param{font-size:11px;color:#bfc8d0}.tactical-choices button[aria-pressed=true]{outline:1px solid #dab36e;background:#423a2a}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){#tactical-menu{width:132px;bottom:48px;left:6px}#tactical-menu[data-mode]:not([data-mode=root]){width:min(340px,calc(100% - 12px))}#tactical-options{max-height:min(48vh,calc(100dvh - 200px))}.tactical-buttons button{min-height:29px;font-size:11px}.command-card{min-height:30px!important}.command-card small{font-size:9px}}
+@media(max-height:420px){#tactical-options{max-height: min(53vh,calc(100dvh - 100px))}#tactical-menu{bottom:43px}.tactical-buttons button{min-height:26px}}
+
+.resource.ready.action{color:var(--cmd-action)}.resource.ready.bonus{color:var(--cmd-bonus)}.resource.ready.reaction{color:var(--cmd-reaction)}.resource.class-resource{color:var(--cmd-free)}
