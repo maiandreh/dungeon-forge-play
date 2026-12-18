@@ -458,3 +458,31 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  .inventory-stage{height:142px;min-height:142px}.inventory-item,.inventory-empty{height:48px}
  .inventory-doll,.inventory-bag{gap:4px;padding:5px}.inventory-filter{min-height:18px}
 }
+
+/* Compact, original tactical command dock: always inside the map viewport. */
+#tactical-menu{position:absolute;z-index:5;left:10px;bottom:58px;width:min(285px,calc(100% - 20px));display:grid;gap:5px;pointer-events:none}
+#tactical-menu[hidden],#tactical-options[hidden]{display:none!important}
+.tactical-buttons,#tactical-options{pointer-events:auto;border:1px solid #857358;border-radius:8px;background:#172128f2;box-shadow:0 5px 16px #0007;padding:5px}
+.tactical-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.tactical-buttons button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:43px;padding:5px 2px;font-size:11px;white-space:nowrap;background:#26333d;color:#eee6d5;border:1px solid #495760;border-radius:5px}
+.tactical-buttons button small{font-size:10px;color:#aebdc8}
+.tactical-buttons button[aria-pressed=true]{background:#d4b77b;color:#151b21;border-color:#f0d5a2}
+.tactical-buttons button[aria-pressed=true] small{color:#423723}
+.tactical-buttons button:disabled{opacity:.45}
+#tactical-options{display:grid;gap:5px;padding:8px}
+.tactical-heading,.tactical-pages{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.tactical-heading strong{font-size:13px;color:#ecd5a8}.tactical-heading button,.tactical-pages button{min-height:25px;padding:1px 9px}
+#tactical-options>small{font-size:11px;color:#bdc9d0}
+.tactical-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.tactical-choices button{min-height:39px;font-size:11px;line-height:1.15;padding:4px;overflow-wrap:anywhere}
+.tactical-pages{font-size:11px}
+.xp-progress{position:relative;overflow:hidden;border-radius:4px;background:#20313e;border:1px solid #41515c;margin-top:3px;height:15px;font-size:9px;text-align:center;color:#fff;line-height:13px}
+.xp-progress:before{content:"";position:absolute;inset:0 auto 0 0;width:var(--xp);background:#536f9b}
+.xp-progress span{position:relative;font-weight:600}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ #tactical-menu{left:6px;bottom:48px;width:min(250px,calc(100% - 12px));gap:3px}
+ .tactical-buttons{padding:3px;gap:3px}.tactical-buttons button{min-height:34px;font-size:10px}
+ .tactical-buttons button small{font-size:9px}#tactical-options{padding:5px;gap:3px}
+ .tactical-choices button{min-height:32px;font-size:10px}.tactical-heading strong{font-size:11px}
+ .xp-progress{height:12px;line-height:10px;font-size:8px}
+}
