@@ -1,0 +1,1 @@
+const i=Object.freeze({Atletismo:"str",Acrobacia:"dex",Furtividade:"dex",Percep\u00E7\u00E3o:"wis",Medicina:"wis",Investiga\u00E7\u00E3o:"int",Intimida\u00E7\u00E3o:"cha",Sobreviv\u00EAncia:"wis",Arcanismo:"int",Religi\u00E3o:"int",Natureza:"int",Hist\u00F3ria:"int"});export{i as skills};

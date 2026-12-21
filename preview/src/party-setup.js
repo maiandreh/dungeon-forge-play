@@ -1,0 +1,1 @@
+function t({occupied:r,slotUid:l,selectedUid:e,observer:o}){return r?o||l!==e?{controller:"ai",label:"IA"}:{controller:"human",label:"Voc\xEA"}:{controller:"empty",label:""}}export{t as partyControllerLabel};

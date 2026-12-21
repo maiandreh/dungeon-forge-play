@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewDate": "2026-12-17",
+  "reviewDate": "2026-12-20",
   "scope": "Catálogos atuais e exemplos; não certifica titularidade, proveniência de cada linha nem compatibilidade integral com SRD.",
   "sources": {
     "srd-5.1": {
@@ -11,7 +11,7 @@
     "srd-5.2.1": {
       "license": "CC-BY-4.0",
       "url": "https://www.dndbeyond.com/srd",
-      "scope": "Referência complementar explícita; não migra o ruleset."
+      "scope": "Referência para migração incremental de progressão, feats e escala de magia; demais regras em auditoria."
     },
     "project": {
       "license": "project-authored",
@@ -24,38 +24,194 @@
       "fire-bolt": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "fire-bolt"
       },
       "sacred-flame": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "sacred-flame"
       },
       "magic-missile": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "magic-missile"
       },
       "healing-word": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "healing-word"
       },
       "bless": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "bless"
       },
       "ice-knife": {
         "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "reference": "Ice Knife",
-        "adaptation": "localized-and-simplified"
+        "reference": "ice-knife",
+        "adaptation": "localized-and-simplified; SRD 5.2.1 scaling",
+        "derivedFrom": "srd-5.2.1"
       },
       "radiance-burst": {
         "source": "project",
         "status": "reviewed-preliminary",
         "adaptation": "project-design"
+      },
+      "guidance": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Automação própria; geometria e duração discreta do protótipo.",
+        "reference": "Spells / Guidance"
+      },
+      "poison-spray": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Automação própria; geometria e duração discreta do protótipo.",
+        "reference": "Spells / Poison Spray"
+      },
+      "acid-splash": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Automação própria; geometria e duração discreta do protótipo.",
+        "reference": "Spells / Acid Splash"
+      },
+      "spare-the-dying": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Automação própria; geometria e duração discreta do protótipo.",
+        "reference": "Spells / Spare the Dying"
+      },
+      "cure-wounds": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Automação própria; geometria e duração discreta do protótipo.",
+        "reference": "Spells / Cure Wounds"
+      },
+      "hunters-mark": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "longstrider": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "lesser-restoration": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "light": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "guiding-bolt": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "aid": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "mass-healing-word": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "death-ward": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "mass-cure-wounds": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "mage-armor": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "mage-armor"
+      },
+      "false-life": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "false-life"
+      },
+      "ray-of-frost": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "ray-of-frost"
+      },
+      "burning-hands": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "burning-hands"
+      },
+      "shatter": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "shatter"
+      },
+      "fireball": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "fireball"
+      },
+      "lightning-bolt": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "lightning-bolt"
+      },
+      "blight": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "blight"
+      },
+      "cone-of-cold": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; finite tactical automation and flat cell geometry",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "cone-of-cold"
+      },
+      "scorching-ray": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; separate attack rolls for allocated rays",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "scorching-ray"
       }
     },
     "classes": {
@@ -72,12 +228,16 @@
       "cleric": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "Ficha e magias iniciais adaptadas; capacidade de espaços dos níveis 1–10 conforme SRD 5.2.1.",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "Class Features table, Spell Slots per Spell Level"
       },
       "wizard": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "Ficha e magias iniciais adaptadas; capacidade de espaços dos níveis 1–10 conforme SRD 5.2.1.",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "Class Features table, Spell Slots per Spell Level"
       },
       "ranger": {
         "source": "srd-5.1",
@@ -298,6 +458,36 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "adaptation": "localized-and-simplified"
+      },
+      "greataxe": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Atributos da arma adaptados à malha de 5 pés da POC.",
+        "reference": "Equipment / Weapons"
+      },
+      "glaive": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Atributos da arma adaptados à malha de 5 pés da POC.",
+        "reference": "Equipment / Weapons"
+      },
+      "greatclub": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Atributos da arma adaptados à malha de 5 pés da POC.",
+        "reference": "Equipment / Weapons"
+      },
+      "shortsword": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Atributos da arma adaptados à malha de 5 pés da POC.",
+        "reference": "Equipment / Weapons"
+      },
+      "scimitar": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Atributos da arma adaptados à malha de 5 pés da POC.",
+        "reference": "Equipment / Weapons"
       }
     },
     "actions": {
@@ -312,9 +502,9 @@
         "adaptation": "localized-and-simplified"
       },
       "martial_strike": {
-        "source": "srd-5.1",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
       },
       "dash": {
         "source": "srd-5.1",
@@ -332,9 +522,10 @@
         "adaptation": "localized-and-simplified"
       },
       "second_wind": {
-        "source": "srd-5.1",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "Contador por nível, uma carga no descanso curto e todas no longo.",
+        "reference": "Fighter"
       },
       "stabilize": {
         "source": "srd-5.1",
@@ -392,9 +583,137 @@
         "adaptation": "project-design"
       },
       "action_surge": {
-        "source": "project",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "Regra provisória própria: ação adicional com carga por sala de descanso; não reivindica fidelidade integral a uma edição."
+        "adaptation": "Ação adicional não Magic; contador recuperável no descanso.",
+        "reference": "Fighter"
+      },
+      "light_strike": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação adaptada ao comando tático da POC.",
+        "reference": "Equipment / Light and Nick; Rules Glossary / Prone"
+      },
+      "nick_strike": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação adaptada ao comando tático da POC.",
+        "reference": "Equipment / Light and Nick; Rules Glossary / Prone"
+      },
+      "stand_up": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação adaptada ao comando tático da POC.",
+        "reference": "Equipment / Light and Nick; Rules Glossary / Prone"
+      },
+      "grapple": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação de ataque, escape ou liberação no motor próprio.",
+        "reference": "Rules Glossary / Unarmed Strike and Grappling"
+      },
+      "unarmed_strike": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação de ataque, escape ou liberação no motor próprio.",
+        "reference": "Rules Glossary / Unarmed Strike and Grappling"
+      },
+      "escape_grapple": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação de ataque, escape ou liberação no motor próprio.",
+        "reference": "Rules Glossary / Unarmed Strike and Grappling"
+      },
+      "release_grapple": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Ação de ataque, escape ou liberação no motor próprio.",
+        "reference": "Rules Glossary / Unarmed Strike and Grappling"
+      },
+      "cunning_dash": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Reusa comandos e economia de ações do motor.",
+        "reference": "Rogue / Thief"
+      },
+      "cunning_disengage": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Reusa comandos e economia de ações do motor.",
+        "reference": "Rogue / Thief"
+      },
+      "cunning_hide": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Reusa comandos e economia de ações do motor.",
+        "reference": "Rogue / Thief"
+      },
+      "steady_aim": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Reusa comandos e economia de ações do motor.",
+        "reference": "Rogue / Thief"
+      },
+      "fast_interact": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Reusa comandos e economia de ações do motor.",
+        "reference": "Rogue / Thief"
+      },
+      "flurry_of_blows": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "patient_defense": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "patient_defense_focus": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "step_of_wind": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "step_of_wind_focus": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "wholeness_of_body": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "tireless": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "divine_spark_heal": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "divine_spark_harm": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "turn_undead": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "preserve_life": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
       }
     },
     "conditions": {
@@ -437,6 +756,17 @@
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
         "adaptation": "localized-and-simplified"
+      },
+      "grappled": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Vínculo persistente, deslocamento zero e desvantagem contextual.",
+        "reference": "Rules Glossary / Grappled"
+      },
+      "stunned": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
       }
     },
     "damageTypes": {
@@ -508,14 +838,15 @@
     },
     "features": {
       "second_wind": {
-        "source": "srd-5.1",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "Contador por nível, uma carga no descanso curto e todas no longo.",
+        "reference": "Fighter"
       },
       "martial_arts": {
-        "source": "srd-5.1",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
       },
       "unarmored_defense": {
         "source": "srd-5.1",
@@ -523,9 +854,307 @@
         "adaptation": "localized-and-simplified"
       },
       "action_surge": {
-        "source": "project",
+        "source": "srd-5.2.1",
         "status": "reviewed-preliminary",
-        "adaptation": "Regra provisória própria: ação adicional com carga por sala de descanso; não reivindica fidelidade integral a uma edição."
+        "adaptation": "Ação adicional não Magic; contador recuperável no descanso.",
+        "reference": "Fighter"
+      },
+      "extra_attack": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; attack action budget / optional hit-window effect"
+      },
+      "sneak_attack": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; attack action budget / optional hit-window effect"
+      },
+      "weapon_mastery": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Treinamento persistente por tipo de arma e escolha declarativa de efeito.",
+        "reference": "Class Features / Weapon Mastery and Tactical Master"
+      },
+      "tactical_master": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Treinamento persistente por tipo de arma e escolha declarativa de efeito.",
+        "reference": "Class Features / Weapon Mastery and Tactical Master"
+      },
+      "fighting_style": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Oportunidade de escolha de talento de estilo.",
+        "reference": "Classes / Fighting Style"
+      },
+      "tactical_mind": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "tactical_shift": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "indomitable": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "improved_critical": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "remarkable_athlete": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "additional_fighting_style": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "heroic_warrior": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada no motor do projeto.",
+        "reference": "Fighter / Champion"
+      },
+      "expertise": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "cunning_action": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "steady_aim": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "cunning_strike": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "uncanny_dodge": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "evasion": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "reliable_talent": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "fast_hands": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Resolução tática localizada; ver limites no lote D01.2.",
+        "reference": "Rogue / Thief"
+      },
+      "monks_focus": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "unarmored_movement": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "uncanny_metabolism": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "deflect_attacks": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "stunning_strike": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "empowered_strikes": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "heightened_focus": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "self_restoration": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "open_hand_technique": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "wholeness_of_body": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "spellcasting": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "favored_enemy": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "deft_explorer": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "roving": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "tireless": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "hunters_lore": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "hunters_prey": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "defensive_tactics": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Ranger/Hunter tactical progression"
+      },
+      "divine_order": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "channel_divinity": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "sear_undead": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "disciple_of_life": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "preserve_life": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "blessed_healer": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "blessed_strikes": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "divine_intervention": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Cleric/Life Domain tactical progression"
+      },
+      "arcane_recovery": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "arcane_recovery"
+      },
+      "scholar": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "scholar"
+      },
+      "memorize_spell": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "memorize_spell"
+      },
+      "evocation_savant": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "evocation_savant"
+      },
+      "potent_cantrip": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "potent_cantrip"
+      },
+      "sculpt_spells": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "sculpt_spells"
+      },
+      "empowered_evocation": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; bounded tactical implementation",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "empowered_evocation"
       }
     },
     "weaponProperties": {
@@ -552,7 +1181,9 @@
       "loading": {
         "source": "srd-5.1",
         "status": "reviewed-preliminary",
-        "adaptation": "localized-and-simplified"
+        "adaptation": "one shot per weapon per Attack action; ammunition inventory not modeled",
+        "derivedFrom": "srd-5.2.1",
+        "reference": "Loading"
       },
       "range": {
         "source": "srd-5.1",
@@ -595,6 +1226,252 @@
         "source": "project",
         "status": "reviewed-preliminary",
         "adaptation": "project-design"
+      }
+    },
+    "feats": {
+      "ability_score_improvement": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized; implemented as a rest-room choice"
+      },
+      "alert": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "savage_attacker": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "skilled": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "archery": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "defense": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "great_weapon_fighting": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "two_weapon_fighting": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Efeitos implementados em motor próprio; Skilled limitado a perícias existentes.",
+        "reference": "Feats"
+      },
+      "grappler": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Um alvo por agente, arraste discreto e gatilho de golpe desarmado.",
+        "reference": "Feats / Grappler"
+      },
+      "magic_initiate": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subconjunto executável das listas SRD, carga por descanso de andar.",
+        "reference": "Feats / Magic Initiate"
+      }
+    },
+    "classAdvancement": {
+      "barbarian": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "bard": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "cleric": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "druid": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "fighter": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "monk": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "paladin": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "ranger": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "rogue": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "sorcerer": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "warlock": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      },
+      "wizard": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "grant identifiers only; not a claim of complete playable class"
+      }
+    },
+    "weaponMasteries": {
+      "cleave": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "graze": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "nick": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "push": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "sap": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "slow": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "topple": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      },
+      "vex": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Maestria aplicada por efeitos e decisões do motor tático.",
+        "reference": "Equipment / Mastery Properties"
+      }
+    },
+    "subclasses": {
+      "champion": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse executável.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "thief": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse parcialmente executável: Fast Hands; outros recursos dependem de sistemas espaciais e furtividade.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "open_hand": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "localized-and-simplified; Monk/Open Hand tactical progression"
+      },
+      "hunter": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "life_domain": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "evoker": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "berserker": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "lore": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "land": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "devotion": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "draconic_sorcery": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
+      },
+      "fiend": {
+        "source": "srd-5.2.1",
+        "status": "reviewed-preliminary",
+        "adaptation": "Subclasse planejada, sem concessões executáveis.",
+        "reference": "Character Classes / Subclasses"
       }
     }
   }
