@@ -1,1 +1,1 @@
-import{effectiveSpeed as d}from"../domain/masteries.js?v=0.16.0-dev.1-f8a44fd53452";function n(t,e,{dash:i,disengage:o,dodge:a}){i&&(t.moves+=d(e),e.dashCount=(e.dashCount??0)+1),o&&(e.disengaged=!0),a&&(e.dodging=!0)}export{n as applyTacticalStance};
+import{effectiveSpeed as d}from"../domain/masteries.js?v=0.16.0-dev.2-8c8c4140047c";function n(t,e,{dash:i,disengage:o,dodge:a}){i&&(t.moves+=d(e),e.dashCount=(e.dashCount??0)+1),o&&(e.disengaged=!0),a&&(e.dodging=!0)}export{n as applyTacticalStance};
