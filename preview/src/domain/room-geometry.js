@@ -1,0 +1,1 @@
+import{gridKey as f,insideRoom as s}from"./grid.js?v=0.16.0-dev.3-d93df6cc5945";const p=o=>({x:o.left+o.w-2,y:o.top+o.h-2});function n(o){const l=[];for(let t=o.top;t<o.top+o.h;t++)for(let e=o.left;e<o.left+o.w;e++)s(o,{x:e,y:t})&&l.push(f(e,t));return l}export{n as roomCells,p as stairsFor};

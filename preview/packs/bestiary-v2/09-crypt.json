@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [{
+    "id": "core:shadow",
+    "revision": 2,
+    "page": 323,
+    "role": "combatant",
+    "size": "medium",
+    "scores": {"str":6,"dex":14,"con":13,"int":6,"wis":10,"cha":8},
+    "ac": 12, "hp": 27, "speed": 8,
+    "proficiency": 2, "saves": [],
+    "skillProficiencies": ["Furtividade"], "skillExpertise": ["Furtividade"],
+    "passivePerception": 10, "darkvision": 12,
+    "vulnerabilities": ["radiant"],
+    "resistances": ["acid","cold","fire","lightning","thunder"],
+    "immunities": ["necrotic","poison"],
+    "conditionImmunities": [
+      "exhaustion","frightened","grappled","paralyzed","petrified","poisoned",
+      "prone","restrained","unconscious"
+    ],
+    "attacks": [
+      {"id":"draining-swipe","mode":"melee","bonus":4,"count":1,"die":6,"flat":2,"type":"necrotic","effect":{"op":"strength-drain"}}
+    ],
+    "traits": ["amorphous","sunlight-weakness","shadow-stealth"],
+    "referenceRating": {"cr":0.5,"xp":100},
+    "limitations": ["Sem criação tardia de outra Shadow. Frestas dependem de marcação explícita no mapa."]
+  }],
+  "extensions": [{
+    "id": "core:shadow",
+    "name": "Sombra",
+    "creatureType": "undead",
+    "habitat": "crypt",
+    "color": "#534d68",
+    "origin": {
+      "source": "srd-5.2.1", "reference": "Shadow",
+      "status": "reviewed-preliminary", "adaptation": "localized-no-delayed-spawn"
+    },
+    "social": {
+      "affinity": null, "signal": "none",
+      "ratings": {
+        "sociality":"low","organization":"veryLow","communication":"veryLow",
+        "territoriality":"high","aggression":"high","courage":"high"
+      },
+      "design": "Emboscadora da cripta sem convocação ou formação mista.",
+      "source": "project-design"
+    }
+  }]
+}

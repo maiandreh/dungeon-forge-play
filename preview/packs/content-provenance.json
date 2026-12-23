@@ -567,6 +567,21 @@
         "status": "reviewed-preliminary",
         "adaptation": "project-design"
       },
+      "carry_ally": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "deliver_ally": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
+      "drop_ally": {
+        "source": "project",
+        "status": "reviewed-preliminary",
+        "adaptation": "project-design"
+      },
       "search_room": {
         "source": "project",
         "status": "reviewed-preliminary",

@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [
+    {
+      "id": "core:rat",
+      "revision": 2,
+      "page": 378,
+      "role": "combatant",
+      "scores": {
+        "str": 7,
+        "dex": 15,
+        "con": 11,
+        "int": 2,
+        "wis": 10,
+        "cha": 4
+      },
+      "ac": 12,
+      "hp": 7,
+      "speed": 6,
+      "passivePerception": 10,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "bite",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 1,
+          "die": 4,
+          "flat": 2,
+          "type": "piercing"
+        }
+      ],
+      "traits": [
+        "keen-smell",
+        "pack-tactics"
+      ],
+      "referenceRating": {
+        "cr": 0.125,
+        "xp": 25
+      },
+      "limitations": [
+        "Não há trilhas olfativas no mapa."
+      ]
+    },
+    {
+      "id": "core:wolf",
+      "revision": 2,
+      "page": 393,
+      "role": "combatant",
+      "scores": {
+        "str": 12,
+        "dex": 15,
+        "con": 12,
+        "int": 3,
+        "wis": 12,
+        "cha": 6
+      },
+      "ac": 12,
+      "hp": 11,
+      "speed": 7,
+      "passivePerception": 13,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "bite",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 2,
+          "die": 4,
+          "flat": 2,
+          "type": "piercing",
+          "effect": {
+            "op": "prone",
+            "ability": "str",
+            "dc": 11
+          }
+        }
+      ],
+      "traits": [
+        "keen-hearing",
+        "keen-smell",
+        "pack-tactics"
+      ],
+      "referenceRating": null,
+      "limitations": [
+        "Lobo cavernoso com defesa, visão e velocidade locais."
+      ],
+      "stealth": 4
+    },
+    {
+      "id": "core:bat",
+      "revision": 2,
+      "page": 373,
+      "role": "sentinel",
+      "scores": {
+        "str": 15,
+        "dex": 16,
+        "con": 11,
+        "int": 2,
+        "wis": 12,
+        "cha": 6
+      },
+      "ac": 13,
+      "hp": 22,
+      "speed": 2,
+      "passivePerception": 11,
+      "darkvision": 0,
+      "attacks": [
+        {
+          "id": "bite",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 1,
+          "die": 6,
+          "flat": 2,
+          "type": "piercing"
+        }
+      ],
+      "traits": [
+        "echolocation",
+        "keen-hearing"
+      ],
+      "referenceRating": {
+        "cr": 0.25,
+        "xp": 50
+      },
+      "limitations": [
+        "Voo em plano tático, sem altitude."
+      ],
+      "fly": 12,
+      "blindsight": 12,
+      "size": "large"
+    },
+    {
+      "id": "core:spider",
+      "revision": 2,
+      "page": 379,
+      "role": "combatant",
+      "scores": {
+        "str": 14,
+        "dex": 16,
+        "con": 12,
+        "int": 2,
+        "wis": 11,
+        "cha": 4
+      },
+      "ac": 14,
+      "hp": 26,
+      "speed": 6,
+      "passivePerception": 10,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "bite",
+          "mode": "melee",
+          "bonus": 5,
+          "count": 1,
+          "die": 8,
+          "flat": 3,
+          "type": "piercing",
+          "effect": {
+            "op": "venom",
+            "stabilizes": true,
+            "ability": "con",
+            "dc": 11,
+            "count": 2,
+            "die": 8
+          }
+        },
+        {
+          "id": "web",
+          "mode": "ranged",
+          "bonus": 5,
+          "count": 1,
+          "die": 1,
+          "flat": 0,
+          "type": "piercing",
+          "range": 6,
+          "longRange": 12,
+          "effect": {
+            "op": "web",
+            "dc": 12,
+            "recharge": 5
+          }
+        }
+      ],
+      "traits": [
+        "spider-climb",
+        "web-sense",
+        "web-walker"
+      ],
+      "referenceRating": {
+        "cr": 1,
+        "xp": 200
+      },
+      "limitations": [
+        "Sem tetos ou rede de teias conectadas. Teia removível por teste, sem objeto destrutível."
+      ],
+      "climb": 6,
+      "blindsight": 2,
+      "stealth": 7
+    },
+    {
+      "id": "core:scorpion",
+      "revision": 2,
+      "page": 378,
+      "role": "combatant",
+      "scores": {
+        "str": 15,
+        "dex": 13,
+        "con": 15,
+        "int": 1,
+        "wis": 9,
+        "cha": 3
+      },
+      "ac": 15,
+      "hp": 52,
+      "speed": 8,
+      "passivePerception": 9,
+      "darkvision": 0,
+      "attacks": [
+        {
+          "id": "claw",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 1,
+          "die": 8,
+          "flat": 2,
+          "type": "bludgeoning",
+          "effect": {
+            "op": "grapple",
+            "dc": 12
+          }
+        },
+        {
+          "id": "sting",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 1,
+          "die": 10,
+          "flat": 2,
+          "type": "piercing",
+          "effect": {
+            "op": "venom",
+            "ability": "con",
+            "dc": 12,
+            "count": 4,
+            "die": 10
+          }
+        }
+      ],
+      "traits": [],
+      "referenceRating": {
+        "cr": 3,
+        "xp": 700
+      },
+      "limitations": [
+        "Sequência contra alvo único. Motor de agarrão mantém uma vítima por fonte."
+      ],
+      "blindsight": 12,
+      "multiattack": [
+        "claw",
+        "claw",
+        "sting"
+      ]
+    }
+  ]
+}

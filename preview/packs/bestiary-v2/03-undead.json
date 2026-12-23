@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [
+    {
+      "id": "core:skeleton",
+      "revision": 2,
+      "page": 346,
+      "role": "combatant",
+      "scores": {
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 6,
+        "wis": 8,
+        "cha": 5
+      },
+      "ac": 13,
+      "hp": 13,
+      "speed": 6,
+      "passivePerception": 9,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "shortsword",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 1,
+          "die": 6,
+          "flat": 2,
+          "type": "piercing"
+        },
+        {
+          "id": "shortbow",
+          "mode": "ranged",
+          "bonus": 4,
+          "count": 1,
+          "die": 6,
+          "flat": 2,
+          "type": "piercing",
+          "range": 16,
+          "longRange": 64
+        }
+      ],
+      "traits": [],
+      "referenceRating": {
+        "cr": 0.25,
+        "xp": 50
+      },
+      "limitations": [],
+      "immunities": [
+        "poison"
+      ],
+      "vulnerabilities": [
+        "bludgeoning"
+      ],
+      "conditionImmunities": [
+        "exhaustion",
+        "poisoned"
+      ]
+    },
+    {
+      "id": "core:bone-archer",
+      "revision": 2,
+      "page": 346,
+      "role": "archer",
+      "scores": {
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 6,
+        "wis": 8,
+        "cha": 5
+      },
+      "ac": 12,
+      "hp": 10,
+      "speed": 4,
+      "passivePerception": 11,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "shortbow",
+          "mode": "ranged",
+          "bonus": 4,
+          "count": 1,
+          "die": 6,
+          "flat": 0,
+          "type": "piercing",
+          "range": 12,
+          "longRange": 12
+        }
+      ],
+      "traits": [],
+      "referenceRating": null,
+      "limitations": [
+        "Variante do projeto, usa apenas o arco local."
+      ],
+      "immunities": [
+        "poison"
+      ],
+      "vulnerabilities": [
+        "bludgeoning"
+      ],
+      "conditionImmunities": [
+        "exhaustion",
+        "poisoned"
+      ]
+    },
+    {
+      "id": "core:zombie",
+      "revision": 2,
+      "page": 356,
+      "role": "combatant",
+      "scores": {
+        "str": 13,
+        "dex": 6,
+        "con": 16,
+        "int": 3,
+        "wis": 6,
+        "cha": 5
+      },
+      "ac": 8,
+      "hp": 22,
+      "speed": 4,
+      "passivePerception": 8,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "slam",
+          "mode": "melee",
+          "bonus": 3,
+          "count": 1,
+          "die": 6,
+          "flat": 1,
+          "type": "bludgeoning"
+        }
+      ],
+      "traits": [
+        "undead-fortitude"
+      ],
+      "referenceRating": {
+        "cr": 0.25,
+        "xp": 50
+      },
+      "limitations": [],
+      "saves": [
+        "wis"
+      ],
+      "proficiency": 2,
+      "immunities": [
+        "poison"
+      ],
+      "conditionImmunities": [
+        "poisoned"
+      ]
+    },
+    {
+      "id": "core:ghoul",
+      "revision": 2,
+      "page": 312,
+      "role": "combatant",
+      "scores": {
+        "str": 13,
+        "dex": 15,
+        "con": 10,
+        "int": 7,
+        "wis": 10,
+        "cha": 6
+      },
+      "ac": 12,
+      "hp": 22,
+      "speed": 6,
+      "passivePerception": 10,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "claws",
+          "mode": "melee",
+          "bonus": 4,
+          "count": 2,
+          "die": 4,
+          "flat": 2,
+          "type": "slashing",
+          "effect": {
+            "op": "paralyze",
+            "ability": "con",
+            "dc": 10,
+            "turns": 10
+          }
+        },
+        {
+          "id": "bite",
+          "mode": "melee",
+          "bonus": 2,
+          "count": 2,
+          "die": 6,
+          "flat": 2,
+          "type": "piercing"
+        }
+      ],
+      "traits": [],
+      "referenceRating": {
+        "cr": 1,
+        "xp": 200
+      },
+      "limitations": [],
+      "immunities": [
+        "poison"
+      ],
+      "conditionImmunities": [
+        "charmed",
+        "exhaustion",
+        "poisoned"
+      ]
+    },
+    {
+      "id": "core:wraith",
+      "revision": 2,
+      "page": 355,
+      "role": "combatant",
+      "scores": {
+        "str": 6,
+        "dex": 16,
+        "con": 16,
+        "int": 12,
+        "wis": 14,
+        "cha": 15
+      },
+      "ac": 13,
+      "hp": 67,
+      "speed": 0,
+      "passivePerception": 12,
+      "darkvision": 12,
+      "attacks": [
+        {
+          "id": "life-drain",
+          "mode": "melee",
+          "bonus": 6,
+          "count": 4,
+          "die": 8,
+          "flat": 3,
+          "type": "necrotic",
+          "effect": {
+            "op": "drain",
+            "ability": "con",
+            "dc": 14
+          }
+        }
+      ],
+      "traits": [
+        "sunlight-sensitivity",
+        "incorporeal"
+      ],
+      "referenceRating": {
+        "cr": 5,
+        "xp": 1800
+      },
+      "limitations": [
+        "Criar espectro excluído pelo escopo. Movimento limitado ao piso e obstáculos internos, sem paredes externas ou altitude."
+      ],
+      "fly": 12,
+      "hover": true,
+      "resistances": [
+        "acid",
+        "cold",
+        "fire",
+        "lightning",
+        "thunder"
+      ],
+      "physicalResistance": true,
+      "immunities": [
+        "necrotic",
+        "poison"
+      ],
+      "conditionImmunities": [
+        "charmed",
+        "exhaustion",
+        "grappled",
+        "paralyzed",
+        "petrified",
+        "poisoned",
+        "prone",
+        "restrained"
+      ]
+    }
+  ]
+}

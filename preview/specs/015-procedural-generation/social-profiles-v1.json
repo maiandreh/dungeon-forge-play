@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "status": "group-diagnostic-v1",
+  "complementaryRoleWeight": 1.25,
+  "levels": [
+    "veryLow",
+    "low",
+    "medium",
+    "high",
+    "veryHigh"
+  ],
+  "levelWeights": {
+    "veryLow": 0.1,
+    "low": 0.3,
+    "medium": 0.5,
+    "high": 0.7,
+    "veryHigh": 0.9
+  },
+  "sizeWeightsBySociality": {
+    "veryLow": [
+      95,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "low": [
+      70,
+      25,
+      5,
+      0,
+      0,
+      0
+    ],
+    "medium": [
+      25,
+      45,
+      25,
+      5,
+      0,
+      0
+    ],
+    "high": [
+      10,
+      25,
+      35,
+      20,
+      10,
+      0
+    ],
+    "veryHigh": [
+      5,
+      10,
+      25,
+      30,
+      20,
+      10
+    ]
+  },
+  "maxGeneratedGroupSize": 6,
+  "actionTargetsForFour": {
+    "easy": 3,
+    "normal": 4,
+    "hard": 5,
+    "heroic": 5,
+    "deadly": 6
+  },
+  "actionBiasStrength": 1.5,
+  "alert": {
+    "maxHops": 2,
+    "ttlRounds": 3,
+    "maxSignalPerIncidentPerActor": 1,
+    "signalProbabilityByCommunication": {
+      "veryLow": 0.1,
+      "low": 0.3,
+      "medium": 0.5,
+      "high": 0.7,
+      "veryHigh": 0.9
+    }
+  },
+  "profiles": [
+    {
+      "creatureId": "core:rat",
+      "name": "Rato gigante",
+      "affinity": "rat-colony",
+      "signal": "alarm",
+      "ratings": {
+        "sociality": "veryHigh",
+        "organization": "low",
+        "communication": "medium",
+        "territoriality": "medium",
+        "aggression": "medium",
+        "courage": "low"
+      },
+      "design": "Colônia em abrigo e alimento; investiga ou foge, alarme simples sem coordenação militar.",
+      "source": "ADW-rat"
+    },
+    {
+      "creatureId": "core:wolf",
+      "name": "Lobo cavernoso",
+      "affinity": "wolf-pack",
+      "signal": "alarm",
+      "ratings": {
+        "sociality": "veryHigh",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "high",
+        "aggression": "medium",
+        "courage": "medium"
+      },
+      "design": "Matilha familiar; cooperação e defesa do território, uivo e perseguição conforme deslocamento.",
+      "source": "NPS-wolf"
+    },
+    {
+      "creatureId": "core:bat",
+      "name": "Morcego gigante",
+      "affinity": "bat-roost",
+      "signal": "alarm",
+      "ratings": {
+        "sociality": "high",
+        "organization": "low",
+        "communication": "medium",
+        "territoriality": "medium",
+        "aggression": "low",
+        "courage": "veryLow"
+      },
+      "design": "Abrigo compartilhado e sinais sociais; não assumir ataque em formação nem ecolocalização executável.",
+      "source": "ADW-bat"
+    },
+    {
+      "creatureId": "core:spider",
+      "name": "Aranha gigante",
+      "affinity": null,
+      "signal": "none",
+      "ratings": {
+        "sociality": "veryLow",
+        "organization": "veryLow",
+        "communication": "veryLow",
+        "territoriality": "veryHigh",
+        "aggression": "high",
+        "courage": "medium"
+      },
+      "design": "Predador solitário de emboscada; áreas próprias; vibração de teia não é capacidade nova.",
+      "source": "spider-review"
+    },
+    {
+      "creatureId": "core:scorpion",
+      "name": "Escorpião gigante",
+      "affinity": null,
+      "signal": "none",
+      "ratings": {
+        "sociality": "veryLow",
+        "organization": "veryLow",
+        "communication": "veryLow",
+        "territoriality": "high",
+        "aggression": "medium",
+        "courage": "medium"
+      },
+      "design": "Predador solitário, abrigo e defesa de proximidade; sem comunicação coordenada.",
+      "source": "ADW-scorpion"
+    },
+    {
+      "creatureId": "core:goblin",
+      "name": "Goblin",
+      "affinity": "goblin-band",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "high",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "high",
+        "aggression": "high",
+        "courage": "low"
+      },
+      "design": "Bando de fantasia, emboscada, sentinelas e retirada quando em desvantagem.",
+      "source": "SRD-goblin+design"
+    },
+    {
+      "creatureId": "core:archer",
+      "name": "Goblin arqueiro",
+      "affinity": "goblin-band",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "high",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "high",
+        "aggression": "high",
+        "courage": "low"
+      },
+      "design": "Mesmo bando; papel à distância derivado do ataque, cobertura e mobilidade legais.",
+      "source": "project-goblin"
+    },
+    {
+      "creatureId": "core:kobold",
+      "name": "Kobold lanceiro",
+      "affinity": "kobold-clan",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "veryHigh",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "high",
+        "aggression": "medium",
+        "courage": "low"
+      },
+      "design": "Clã de criaturas pequenas que preferem defesa coletiva, rotas e emboscadas; sem bônus ou armadilhas inventados.",
+      "source": "fantasy-design"
+    },
+    {
+      "creatureId": "core:orc",
+      "name": "Orc guerreiro",
+      "affinity": "orc-warband",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "high",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "high",
+        "aggression": "high",
+        "courage": "high"
+      },
+      "design": "Bando guerreiro da fortificação; guarda, aproximação e defesa de aliados; não representa todo indivíduo da espécie.",
+      "source": "fantasy-design"
+    },
+    {
+      "creatureId": "core:skeleton",
+      "name": "Esqueleto",
+      "affinity": "bone-watch",
+      "signal": "gesture",
+      "ratings": {
+        "sociality": "high",
+        "organization": "medium",
+        "communication": "low",
+        "territoriality": "high",
+        "aggression": "high",
+        "courage": "veryHigh"
+      },
+      "design": "Guarda reanimada, tarefas repetitivas e coordenação simples; sem fala ou imunidade concedida pelo perfil.",
+      "source": "SRD-undead+design"
+    },
+    {
+      "creatureId": "core:bone-archer",
+      "name": "Arqueiro esqueletal",
+      "affinity": "bone-watch",
+      "signal": "gesture",
+      "ratings": {
+        "sociality": "high",
+        "organization": "medium",
+        "communication": "low",
+        "territoriality": "high",
+        "aggression": "high",
+        "courage": "veryHigh"
+      },
+      "design": "Mesma guarda; posicionamento à distância derivado da ficha; comunicação visual simples.",
+      "source": "project-skeleton"
+    },
+    {
+      "creatureId": "core:zombie",
+      "name": "Zumbi",
+      "affinity": "zombie-horde",
+      "signal": "none",
+      "ratings": {
+        "sociality": "veryHigh",
+        "organization": "veryLow",
+        "communication": "veryLow",
+        "territoriality": "low",
+        "aggression": "high",
+        "courage": "veryHigh"
+      },
+      "design": "Agregação por estímulo, não cooperação tática; segue ruído e alvo percebido sem passe de informação.",
+      "source": "SRD-undead+design"
+    },
+    {
+      "creatureId": "core:ghoul",
+      "name": "Carniçal",
+      "affinity": "ghoul-pack",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "high",
+        "organization": "medium",
+        "communication": "medium",
+        "territoriality": "medium",
+        "aggression": "high",
+        "courage": "medium"
+      },
+      "design": "Grupo oportunista de predadores inteligentes o bastante para coordenar ações simples.",
+      "source": "SRD-undead+design"
+    },
+    {
+      "creatureId": "core:wraith",
+      "name": "Espectro",
+      "affinity": "haunt",
+      "signal": "voice",
+      "ratings": {
+        "sociality": "low",
+        "organization": "high",
+        "communication": "high",
+        "territoriality": "veryHigh",
+        "aggression": "high",
+        "courage": "high"
+      },
+      "design": "Entidade inteligente e possessiva, normalmente isolada; raramente compartilha assombração; sem comando mágico implícito.",
+      "source": "SRD-undead+design"
+    },
+    {
+      "creatureId": "core:slime",
+      "name": "Gosma cinzenta",
+      "affinity": null,
+      "signal": "none",
+      "ratings": {
+        "sociality": "veryLow",
+        "organization": "veryLow",
+        "communication": "veryLow",
+        "territoriality": "low",
+        "aggression": "medium",
+        "courage": "veryHigh"
+      },
+      "design": "Predador reativo de baixa cognição; ausência de recuo estratégico não é imunidade.",
+      "source": "SRD-ooze+design"
+    },
+    {
+      "creatureId": "core:mushroom",
+      "name": "Fungo errante",
+      "affinity": "fungal-patch",
+      "signal": "none",
+      "ratings": {
+        "sociality": "high",
+        "organization": "veryLow",
+        "communication": "veryLow",
+        "territoriality": "high",
+        "aggression": "medium",
+        "courage": "veryHigh"
+      },
+      "design": "Colônia fictícia agregada por micro-habitat; indivíduos reagem por percepção, sem rede micelial telepática.",
+      "source": "project-design"
+    },
+    {
+      "creatureId": "core:guardian",
+      "name": "Guardião de pedra",
+      "affinity": "temple-watch",
+      "signal": "gesture",
+      "ratings": {
+        "sociality": "low",
+        "organization": "high",
+        "communication": "low",
+        "territoriality": "veryHigh",
+        "aggression": "high",
+        "courage": "veryHigh"
+      },
+      "design": "Guarda de posto; aliado apenas se mesma instalação de guarda; rotinas, sem comunicação mágica.",
+      "source": "project-design"
+    },
+    {
+      "creatureId": "core:ice-sentinel",
+      "name": "Sentinela glacial",
+      "affinity": "temple-watch",
+      "signal": "gesture",
+      "ratings": {
+        "sociality": "low",
+        "organization": "high",
+        "communication": "low",
+        "territoriality": "veryHigh",
+        "aggression": "high",
+        "courage": "veryHigh"
+      },
+      "design": "Posto de guarda do templo, pode colaborar com guardião atribuído à mesma vigília.",
+      "source": "project-design"
+    },
+    {
+      "creatureId": "core:fire-imp",
+      "name": "Elemental de brasa",
+      "affinity": "ember-cluster",
+      "signal": "none",
+      "ratings": {
+        "sociality": "medium",
+        "organization": "low",
+        "communication": "veryLow",
+        "territoriality": "medium",
+        "aggression": "high",
+        "courage": "high"
+      },
+      "design": "Elemental original do jogo, não imp infernal; agregação elemental, ataque à distância conforme ficha, sem fala ou telepatia presumidas.",
+      "source": "project-design"
+    },
+    {
+      "creatureId": "core:minotaur",
+      "name": "Minotauro",
+      "affinity": null,
+      "signal": "none",
+      "ratings": {
+        "sociality": "veryLow",
+        "organization": "medium",
+        "communication": "low",
+        "territoriality": "veryHigh",
+        "aggression": "high",
+        "courage": "high"
+      },
+      "design": "Guardião territorial de fantasia; normalmente sozinho; rugido audível é ruído, não convocação automática de quaisquer criaturas.",
+      "source": "SRD-minotaur+design"
+    }
+  ]
+}

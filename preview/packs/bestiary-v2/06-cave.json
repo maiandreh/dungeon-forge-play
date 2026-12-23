@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [{
+    "id": "core:owlbear",
+    "revision": 2,
+    "page": 313,
+    "role": "combatant",
+    "size": "large",
+    "scores": {"str":20,"dex":12,"con":17,"int":3,"wis":12,"cha":7},
+    "ac": 13, "hp": 59, "speed": 8, "climb": 8,
+    "proficiency": 2, "saves": [],
+    "passivePerception": 15, "darkvision": 12,
+    "attacks": [
+      {"id":"rend","mode":"melee","bonus":7,"count":2,"die":8,"flat":5,"type":"slashing"}
+    ],
+    "multiattack": ["rend","rend"],
+    "traits": [],
+    "referenceRating": {"cr":3,"xp":700},
+    "limitations": []
+  }],
+  "extensions": [{
+    "id": "core:owlbear",
+    "name": "Urso-coruja",
+    "creatureType": "monstrosity",
+    "habitat": "cave",
+    "color": "#936742",
+    "origin": {
+      "source": "srd-5.2.1", "reference": "Owlbear",
+      "status": "reviewed-preliminary", "adaptation": "localized-grid"
+    },
+    "social": {
+      "affinity": null, "signal": "none",
+      "ratings": {
+        "sociality":"veryLow","organization":"veryLow","communication":"veryLow",
+        "territoriality":"high","aggression":"high","courage":"high"
+      },
+      "design": "Predador geralmente solitário, territorial e sem convocação.",
+      "source": "project-design"
+    }
+  }]
+}

@@ -1,0 +1,1 @@
+function f(i,o,n){const r=String(i??"").trim();if(r)return r;for(let e=0;e<3;e++){const t=n();if(typeof t=="string"&&t.trim()&&t.trim()!==o)return t.trim()}throw Error("N\xE3o foi poss\xEDvel gerar uma nova seed.")}export{f as nextAdventureSeed};

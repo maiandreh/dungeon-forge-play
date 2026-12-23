@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [
+    {
+      "id": "core:guardian",
+      "role": "sentinel",
+      "revision": 3,
+      "fromRegistry": true,
+      "limitations": [],
+      "scores": {
+        "str": 16,
+        "dex": 8,
+        "con": 16,
+        "int": 6,
+        "wis": 12,
+        "cha": 6
+      },
+      "proficiency": 2,
+      "saves": [],
+      "reactions": [],
+      "multiattack": false,
+      "conditionImmunities": [],
+      "rating": {
+        "kind": "original",
+        "revision": 3,
+        "cr": 0.5,
+        "xp": 100,
+        "evidence": "specs/015-procedural-generation/original-ratings.md#guardian"
+      }
+    },
+    {
+      "id": "core:mushroom",
+      "role": "combatant",
+      "revision": 3,
+      "fromRegistry": true,
+      "limitations": [],
+      "scores": {
+        "str": 12,
+        "dex": 8,
+        "con": 14,
+        "int": 3,
+        "wis": 12,
+        "cha": 4
+      },
+      "proficiency": 2,
+      "saves": [],
+      "reactions": [],
+      "multiattack": false,
+      "conditionImmunities": [],
+      "rating": {
+        "kind": "original",
+        "revision": 3,
+        "cr": 0.125,
+        "xp": 25,
+        "evidence": "specs/015-procedural-generation/original-ratings.md#mushroom"
+      }
+    },
+    {
+      "id": "core:fire-imp",
+      "role": "archer",
+      "revision": 3,
+      "fromRegistry": true,
+      "limitations": [],
+      "scores": {
+        "str": 8,
+        "dex": 14,
+        "con": 12,
+        "int": 6,
+        "wis": 12,
+        "cha": 8
+      },
+      "proficiency": 2,
+      "saves": [],
+      "reactions": [],
+      "multiattack": false,
+      "conditionImmunities": [],
+      "rating": {
+        "kind": "original",
+        "revision": 3,
+        "cr": 0.25,
+        "xp": 50,
+        "evidence": "specs/015-procedural-generation/original-ratings.md#fire-imp"
+      }
+    },
+    {
+      "id": "core:ice-sentinel",
+      "role": "sentinel",
+      "revision": 3,
+      "fromRegistry": true,
+      "limitations": [],
+      "scores": {
+        "str": 14,
+        "dex": 8,
+        "con": 16,
+        "int": 6,
+        "wis": 12,
+        "cha": 6
+      },
+      "proficiency": 2,
+      "saves": [],
+      "reactions": [],
+      "multiattack": false,
+      "conditionImmunities": [],
+      "rating": {
+        "kind": "original",
+        "revision": 3,
+        "cr": 0.5,
+        "xp": 100,
+        "evidence": "specs/015-procedural-generation/original-ratings.md#ice-sentinel"
+      }
+    }
+  ]
+}

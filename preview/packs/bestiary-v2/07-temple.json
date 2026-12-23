@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [{
+    "id": "core:animated-flying-sword",
+    "revision": 2,
+    "page": 259,
+    "role": "combatant",
+    "size": "small",
+    "scores": {"str":12,"dex":15,"con":11,"int":1,"wis":5,"cha":1},
+    "ac": 17, "hp": 14, "speed": 1, "fly": 10, "hover": true,
+    "proficiency": 2, "saves": ["dex"], "initiativeProficiency": true,
+    "passivePerception": 7, "darkvision": 0, "blindsight": 12,
+    "immunities": ["poison","psychic"],
+    "conditionImmunities": [
+      "charmed","deafened","exhaustion","frightened","paralyzed","petrified","poisoned"
+    ],
+    "attacks": [
+      {"id":"slash","mode":"melee","bonus":4,"count":1,"die":8,"flat":2,"type":"slashing"}
+    ],
+    "traits": [],
+    "referenceRating": {"cr":0.25,"xp":50},
+    "limitations": ["Voo em plano tático, sem altitude."]
+  }],
+  "extensions": [{
+    "id": "core:animated-flying-sword",
+    "name": "Espada Voadora Animada",
+    "creatureType": "construct",
+    "habitat": "temple",
+    "color": "#96afc7",
+    "origin": {
+      "source": "srd-5.2.1", "reference": "Animated Flying Sword",
+      "status": "reviewed-preliminary", "adaptation": "localized-planar-flight"
+    },
+    "social": {
+      "affinity": null, "signal": "none",
+      "ratings": {
+        "sociality":"veryLow","organization":"veryLow","communication":"veryLow",
+        "territoriality":"high","aggression":"high","courage":"veryHigh"
+      },
+      "design": "Guarda móvel do templo, sem convocação nem formação mista.",
+      "source": "project-design"
+    }
+  }]
+}

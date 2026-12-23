@@ -606,3 +606,24 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
 /* DF-014: indicate control, not rank, in party composition. */
 #party-choices .party-choice[data-controller="human"]{border-color:#90c8bd;box-shadow:inset 0 0 0 1px #90c8bd44}
 #party-choices .party-choice[data-controller="human"]>label:first-of-type{color:#b6e4d9;font-weight:600}
+
+.seed-actions{flex-wrap:wrap}
+
+/* WEB01 — entrada por personagem e controle durante a jornada */
+#party-dialog{width:min(570px,95vw);max-height:94dvh;overflow-y:auto}
+#party-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px 0}
+#party-choices button.party-choice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:12px 4px;min-width:0;height:auto;white-space:normal;color:#ede3cc;background:#101721da;border:1px solid #544735;border-radius:9px;cursor:pointer}
+#party-choices button.party-choice[aria-pressed=true]{border-color:#edc782;background:linear-gradient(#493827,#241d19);box-shadow:inset 0 0 0 1px #e6b87555}
+#party-choices .party-emblem{font-size:26px;line-height:1.15}
+#party-choices .party-role{font-size:11px;color:#c8bca5;line-height:1.3}
+#party-advanced summary{cursor:pointer;color:#d1be9d;padding:6px 0}
+#party-advanced{margin-bottom:10px}
+#party-advanced select{min-width:0;max-width:65%}
+.journey-controls{display:flex;gap:6px}
+.journey-controls button{min-height:34px}
+#auto-toggle{flex:1}
+#auto-toggle[aria-pressed=true]{background:#284941;border-color:#75b9a8}
+#autoplay-speed{min-width:58px;font-variant-numeric:tabular-nums}
+#autoplay-panel [hidden]{display:none}
+@media(max-width:480px){#party-choices{grid-template-columns:repeat(2,minmax(0,1fr))}#party-choices button.party-choice{padding:7px 2px}}
+.floor-progress .rest-destination{display:block;margin-top:3px;font-size:clamp(11px,1vw,14px);line-height:1.2}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "contentKind": "creature",
+  "entries": [{
+    "id": "core:bandit-captain",
+    "revision": 2,
+    "page": 262,
+    "role": "leader",
+    "size": "medium",
+    "scores": {"str":15,"dex":16,"con":14,"int":14,"wis":11,"cha":14},
+    "ac": 15, "hp": 52, "speed": 6,
+    "proficiency": 2, "saves": ["str","dex","wis"],
+    "skillProficiencies": ["Atletismo","Enganação"],
+    "passivePerception": 10, "darkvision": 0,
+    "attacks": [
+      {"id":"scimitar","mode":"melee","bonus":5,"count":1,"die":6,"flat":3,"type":"slashing"},
+      {"id":"pistol","mode":"ranged","bonus":5,"range":6,"longRange":18,"count":1,"die":10,"flat":3,"type":"piercing"}
+    ],
+    "multiattack": {"sequences":[
+      ["scimitar","scimitar"],["scimitar","pistol"],
+      ["pistol","scimitar"],["pistol","pistol"]
+    ]},
+    "reactions": [{"op":"parry","bonus":2,"weapon":"scimitar"}],
+    "traits": [],
+    "referenceRating": {"cr":2,"xp":450},
+    "limitations": []
+  }],
+  "extensions": [{
+    "id": "core:bandit-captain",
+    "name": "Capitão dos Bandidos",
+    "creatureType": "humanoid",
+    "habitat": "fort",
+    "sightRange": 18,
+    "color": "#ad5939",
+    "origin": {
+      "source": "srd-5.2.1", "reference": "Bandit Captain",
+      "status": "reviewed-preliminary", "adaptation": "localized-medium-grid"
+    },
+    "social": {
+      "affinity": null, "signal": "voice",
+      "ratings": {
+        "sociality":"veryLow","organization":"high","communication":"high",
+        "territoriality":"high","aggression":"medium","courage":"high"
+      },
+      "design": "Líder de guarnição. Evitar reunir capitães, sem afiliação automática a outras espécies.",
+      "source": "project-design"
+    }
+  }]
+}
