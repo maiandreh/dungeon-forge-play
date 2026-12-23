@@ -10,7 +10,7 @@ O jogo traduz, simplifica, combina seletivamente e modifica conteúdo dos SRDs. 
 
 ## Modelos
 
-Quaternius — RPG Character Pack — CC0 1.0: https://quaternius.com/packs/rpgcharacters.html — https://creativecommons.org/publicdomain/zero/1.0/ . Modelos convertidos em GLB e armas extraídas. O espelho atual dos arquivos ainda exige comparação com o pacote oficial antes do lançamento comercial.
+Quaternius — RPG Character Pack — CC0 1.0: https://quaternius.com/packs/rpgcharacters.html — https://creativecommons.org/publicdomain/zero/1.0/ . Modelos convertidos em GLB, armas extraídas e retratos renderizados em packs/visuals/party-portraits.png. O espelho atual dos arquivos ainda exige comparação com o pacote oficial antes do lançamento comercial.
 
 ## Biblioteca de renderização
 
