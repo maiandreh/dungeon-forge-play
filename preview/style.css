@@ -787,3 +787,46 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  #party-roster .party-member{--size:42px;padding-block:6px}
  .combat-hud #party-roster{gap:1px}
 }
+
+/* UI02a • Status symbols use shape as well as colour. */
+.status-icon{
+ display:block;width:19px;height:19px;flex:none;fill:none;stroke:currentColor;
+ stroke-width:2.25;stroke-linejoin:round;stroke-linecap:round;
+ filter:drop-shadow(0 1px 1px #02050a)
+}
+.status-icon.neutral{color:#ffd276}
+.status-icon.help{color:#65f2b4}
+.status-icon.harm{color:#ff9180}
+.status-details{
+ color:#fff1cd;background:#111a21;border:1px solid #ae8d5b;border-radius:12px;
+ max-width:min(88vw,330px);max-height:72dvh;overflow:auto;padding:15px 20px;
+ box-shadow:0 8px 44px #0009;font:14px/1.4 system-ui;text-align:left;white-space:normal
+}
+.status-details strong{font:700 18px Georgia}
+.status-details div{display:flex;align-items:center;gap:10px;margin-top:9px}
+.status-details::backdrop{background:#02080d55}
+#party-roster .party-entry{position:relative;flex:none}
+#party-roster .party-member{width:100%}
+#party-roster .party-entry:has(.member-state) .member-info{padding-bottom:22px}
+#party-roster .member-state,#initiative .turn-state{
+ display:flex;align-items:center;justify-content:flex-start;gap:3px;
+ background:none;box-shadow:none;padding:0;border:none;min-width:0;overflow:hidden;
+ border-radius:4px;cursor:help;height:23px;min-height:0
+}
+#party-roster .member-state{position:absolute;bottom:8px;left:73px;width:110px}
+#party-roster .member-state:hover,#initiative .turn-state:hover{background:#eec87825}
+#initiative .turn-state .status-icon{width:14px;height:14px}
+#initiative .turn-state{width:100%;gap:1px;justify-content:center;flex-shrink:0;height:16px}
+#initiative .initiative-card:has(.turn-state){gap:1px;padding-block:1px}
+@media (min-width:1025px) and (min-height:640px){
+ #initiative .turn-state{display:none}
+ #initiative .initiative-card:has(.turn-state){gap:5px;padding-block:5px 2px}
+}
+@media (min-width:1025px) and (min-height:640px) and (max-height:730px){
+ #party-roster .member-state{left:61px;bottom:5px}
+}
+@media (max-width:700px),(max-width:1024px) and (pointer:coarse){
+ #initiative:has(.turn-state) .initiative-card{height:48px}
+ #initiative .initiative-card:has(.turn-state) .hp-track{height:5px;margin:0}
+}
+.status-more{color:#ffdf9b;font:bold 14px/1 system-ui}
