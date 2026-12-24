@@ -830,3 +830,113 @@ main{grid-template-columns:minmax(0,1fr) clamp(205px,18vw,248px);gap:6px;padding
  #initiative .initiative-card:has(.turn-state) .hp-track{height:5px;margin:0}
 }
 .status-more{color:#ffdf9b;font:bold 14px/1 system-ui}
+
+/* UI03 • Playback and camera tools */
+#camera-tools:not([hidden]),#autoplay-panel .journey-controls,
+#autoplay-panel .autoplay-controls:not([hidden]){
+ display:flex;flex-wrap:nowrap;gap:4px;align-items:center
+}
+#camera-nav{flex-direction:row-reverse;align-items:center}
+#camera-nav #camera-toggle[aria-expanded=true],#camera-nav #camera-tools button:hover{
+ color:#85f7e1;border-color:#65c9b0;background:#153939
+}
+#camera-nav .hud-icon,#autoplay-panel .hud-icon{width:19px;height:19px;flex:none}
+#camera-nav #camera-tools{border-radius:10px;background:#071016dc}
+#autoplay-panel:not([hidden]){
+ display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+ padding:6px;gap:4px;color:#fff1d4;background:linear-gradient(#19242a,#0b1118);
+ border:1px solid #c4a26799;border-radius:14px 5px
+}
+#autoplay-panel .journey-controls button,#autoplay-panel .autoplay-controls button{
+ display:inline-flex;justify-content:center;align-items:center;gap:6px;
+ min-width:38px;min-height:38px;padding:6px 10px;border:1px solid transparent;
+ border-radius:8px 3px;background:none;color:#ffedc9;box-shadow:none;white-space:nowrap;
+ font:600 14px system-ui;font-variant-numeric:tabular-nums
+}
+#autoplay-panel #autoplay-speed{min-width:62px;border-inline-color:#c5a8734d;border-radius:0}
+#autoplay-panel .autoplay-controls button{padding:5px}
+#autoplay-panel .autoplay-controls button:disabled{opacity:.4}
+#autoplay-panel .autoplay-controls button:enabled:hover,#autoplay-panel #autoplay-speed:hover{background:#274144}
+#autoplay-panel #auto-toggle{border-color:#caa56b88;background:#30291f}
+#autoplay-panel #auto-toggle[aria-pressed=true]{background:linear-gradient(#ffe59e,#d9a753);color:#251503;font-weight:700}
+#autoplay-panel #playback-mode{display:flex;align-items:center;gap:10px;padding:0 13px;color:#fff1d4;font:600 16px Georgia,serif}
+#playback-mode::before{content:"";width:9px;height:9px;background:#60fbea;transform:rotate(45deg);box-shadow:0 0 9px #21e9c1}
+.paused #playback-mode::before{background:#ffd487;box-shadow:0 0 9px #e99321}
+#autoplay-status{order:-1;flex-basis:100%;text-align:center;font-size:12px}
+#autoplay-progression{width:100%;max-height:24vh;overflow:auto;order:2;font-size:12px}
+#autoplay-floor-history{white-space:pre-wrap}
+@media (min-width:1025px) and (min-height:640px){
+ .combat-hud #autoplay-panel:not([hidden]){
+  width:max-content;max-width:calc(100vw - 460px);padding:9px 12px;
+  border-radius:18px 5px;box-shadow:var(--relief)
+ }
+ #autoplay-panel #autoplay-status{
+  font:600 15px Georgia,serif;background:linear-gradient(90deg,transparent,#080e16ef 12% 88%,transparent);
+  text-shadow:0 1px 4px #000;padding:6px 30px
+ }
+ #autoplay-panel #autoplay-progression{width:max-content;max-height:35vh}
+ .map-wrap #camera-nav button{width:40px;min-width:40px;height:40px;min-height:40px}
+}
+@media(max-width:1024px),(max-height:639px){
+ .combat-hud #autoplay-panel:not([hidden]){padding:4px;gap:2px}
+ #autoplay-panel #playback-mode{display:none}
+ #autoplay-panel.paused #autoplay-status::before{content:"Pausado · ";color:#efca86}
+ #autoplay-panel #auto-toggle{font-size:12px;padding-inline:6px}
+ #autoplay-panel #autoplay-speed{min-width:50px;font-size:12px;padding:4px}
+ #autoplay-panel #autoplay-status{font-size:11px;line-height:1.3}
+ #autoplay-panel .journey-controls,#autoplay-panel .autoplay-controls:not([hidden]){gap:1px}
+}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ .combat-hud:has(#auto-toggle[aria-pressed=true]) #stats{display:none}
+ .combat-hud:has(#auto-toggle[aria-pressed=true]) .hero-panel{display:block}
+ .combat-hud:has(#auto-toggle[aria-pressed=true]) .hud-controls{display:flex;margin:0}
+ .combat-hud:has(#auto-toggle[aria-pressed=true]) #search-room:disabled{display:none}
+ #camera-nav #camera-tools{gap:2px}
+}
+
+/* UI04 — decisões do turno manual */
+.map-wrap #tactical-menu{border:0;background:none;box-shadow:none}
+#tactical-menu .tactical-buttons,#tactical-options{
+ background:linear-gradient(135deg,#202232fa,#0a0d18fa);
+ border:1px solid #9b8055;box-shadow:0 5px 18px #0009,inset 0 0 0 3px #100f17;
+ padding:6px;border-radius:10px;gap:4px
+}
+#tactical-menu .tactical-buttons button{
+ border:1px solid transparent;border-radius:5px;min-height:40px;
+ background:linear-gradient(100deg,#ffffff10,transparent);font-size:13px
+}
+.tactical-buttons button svg:first-child{width:21px;height:21px;flex:none}
+#tactical-menu .tactical-buttons button[data-spent=true]{color:#adb0ba;background:#090c14;text-decoration:line-through}
+#tactical-menu button:is(:hover,:focus-visible):enabled{border-color:#e7c789;background-color:#493923}
+#tactical-menu button:focus-visible{outline:2px solid #f2d391;outline-offset:-2px}
+.map-wrap #tactical-menu[data-mode]:not([data-mode=root]){width:min(540px,calc(100% - 32px))}
+#tactical-options{max-height:min(52vh,calc(100dvh - 150px))}
+#tactical-options .tactical-heading{top:-6px;background:#191b29;padding:3px;justify-content:flex-start;gap:14px}
+#tactical-options .tactical-heading strong{font: bold 16px Georgia,serif}
+#tactical-options .tactical-heading button{min-height:32px}
+#tactical-options .tactical-choices{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+#tactical-options .command-card{min-height:48px;padding:5px 7px;font-size:12px;white-space:normal;background-image:linear-gradient(115deg,#ffffff08,#08091477)}
+#tactical-options .command-card small{font-size:10px;font-weight:400;color:var(--frame,#c1cbd3)}
+#tactical-options .command-card:disabled small{color:#d3bdab}
+@media(max-width:700px),(max-height:530px),(max-width:1024px) and (pointer:coarse){
+ .map-wrap #tactical-menu[data-mode]{left:6px;bottom:48px;width:min(380px,calc(100% - 12px))}
+ #tactical-menu .tactical-buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:3px}
+ #tactical-menu .tactical-buttons button{flex-direction:column;justify-content:center;gap:3px;font-size:11px;white-space:normal;padding:3px}
+ .tactical-buttons button svg:last-child{display:none}
+ #tactical-options .tactical-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #tactical-options{max-height:min(46dvh,calc(100dvh - 145px))}
+}
+#tactical-options:has(.command-card){grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+#tactical-options:has(.command-card) .tactical-heading{position:static;background:transparent;z-index:auto}
+#tactical-options .tactical-choices:has(.command-card){overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:700px),(max-width:1024px) and (pointer:coarse){
+ #tactical-options .command-card{min-height:39px;padding:3px 5px;font-size:11px}
+ #tactical-options:has(.command-card){max-height:min(22dvh,calc(100dvh - 135px))}
+}
+
+/* UI02b — experiência individual junto aos PV */
+.vital-bars{display:grid;gap:1px;min-width:0;flex:none}
+.member-xp{height:3px;border-radius:2px;background:#243653;overflow:hidden}
+.member-xp::before{content:"";display:block;width:var(--progress);height:100%;background:linear-gradient(90deg,#508df4,#89d5ff)}
+#initiative .member-xp{height:2px}
+#stats .hp-track + .xp-progress{margin-top:1px}
